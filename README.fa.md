@@ -20,7 +20,7 @@
   <a href="https://upstar.dev/r/Koimsurai/Arke"><picture><source media="(prefers-color-scheme: dark)" srcset="https://upstar.dev/badge/Koimsurai/Arke/award/windows-dark.svg"><img src="https://upstar.dev/badge/Koimsurai/Arke/award/windows.svg" width="250" height="55" alt="آپ‌استار، ویندوز: برترین صعودکننده هفته"></picture></a>
 </p>
 
-<p align="center"><b>انگلیسی</b> · <a href="README.zh-CN.md">چینی ساده‌شده</a> · <a href="README.zh-TW.md">چینی سنتی</a> · <a href="README.ja.md">ژاپنی</a> · <a href="README.de.md">آلمانی</a> · <a href="README.es.md">اسپانیایی</a> · <a href="README.pt-BR.md">پرتغالی‌ها (برزیل)</a> · <a href="README.ru.md">روسی</a> · <a href="README.fr.md">فرانسوی</a> · <a href="README.ko.md">کره‌ای</a></p>
+<p align="center"><b>انگلیسی</b> · <a href="README.fa.md">فارسی</a> · <a href="README.zh-CN.md">چینی ساده‌شده</a> · <a href="README.zh-TW.md">چینی سنتی</a> · <a href="README.ja.md">ژاپنی</a> · <a href="README.de.md">آلمانی</a> · <a href="README.es.md">اسپانیایی</a> · <a href="README.pt-BR.md">پرتغالی‌ها (برزیل)</a> · <a href="README.ru.md">روسی</a> · <a href="README.fr.md">فرانسوی</a> · <a href="README.ko.md">کره‌ای</a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.webp">
