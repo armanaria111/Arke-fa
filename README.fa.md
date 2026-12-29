@@ -43,7 +43,7 @@
 </div>
 
 > [!Important]
-> آرک فقط در اینجا منتشر می‌شود [GitHub Releases](https://github.com/Koimsurai/Arke/releases) and through the [Scoop bucket](https://github.com/Koimsurai/scoop-bucket), with a mirror on [SourceForge](https://sourceforge.net/projects/arke/). [arke.page](https://arke.page) این وب‌سایت رسمی است و دکمه‌های دانلود آن به همان نسخه‌های منتشرشده در گیت‌هاب منتهی می‌شوند. سایر سایت‌ها توسط من اداره نمی‌شوند و فایل‌های موجود در آن‌ها با نسخه‌های رسمی مطابقت ندارند؛ `arke-explorer.com` و `github.com/arke-file-explorer` [serve malware](https://github.com/Koimsurai/Arke/issues/1034). برای هر نسخه، مجموع‌های کنترلی (checksums) از نوع SHA-256 جهت بررسی و تطبیق ارائه شده است و آرک نیز هنگام اولین اجرا، هرگز درخواست دسترسی‌های مدیریتی نمی‌کند.
+> آرک فقط در اینجا منتشر می‌شود [انتشارهای گیت‌هاب](https://github.com/Koimsurai/Arke/releases) and through the [Scoop bucket](https://github.com/Koimsurai/scoop-bucket), with a mirror on [سورس‌فورج](https://sourceforge.net/projects/arke/). [arke.page](https://arke.page) این وب‌سایت رسمی است و دکمه‌های دانلود آن به همان نسخه‌های منتشرشده در گیت‌هاب منتهی می‌شوند. سایر سایت‌ها توسط من اداره نمی‌شوند و فایل‌های موجود در آن‌ها با نسخه‌های رسمی مطابقت ندارند؛ `arke-explorer.com` و `github.com/arke-file-explorer` [ارائه بدافزار](https://github.com/Koimsurai/Arke/issues/1034). برای هر نسخه، مجموع‌های کنترلی (checksums) از نوع SHA-256 جهت بررسی و تطبیق ارائه شده است و آرک نیز هنگام اولین اجرا، هرگز درخواست دسترسی‌های مدیریتی نمی‌کند.
 <table align="center">
   <tr>
     <td align="center" width="25%"><h3>22 s</h3>کپی کردن ۲۰،۰۰۰ فایل کوچک<br><sub>فایل اکسپلورر: ۳.۵ دقیقه</sub></td>
@@ -130,15 +130,15 @@
 ‡ اشتراک‌گذاری ویندوز روی لپ‌تاپ از طریق وای‌فای (حدود ۲۰ مگابایت بر ثانیه). آرک چندین فایل را به‌طور همزمان کپی می‌کند و فشرده‌سازی SMB را درخواست می‌کند که بیشتر به متن کمک می‌کند؛ فایل‌های فشرده‌شده قبلی حجم کمتری دارند.<br>
 [نحوه اندازه‌گیری این مورد](docs/benchmarks.md)
 
-## Install
+## نصب
 
 هر دو فایل دانلودی، آرک یکسانی هستند و از ویژگی‌ها و به‌روزرسانی‌های مشابهی برخوردارند:
 
-- **نصب‌کننده**: آرک را به منوی Start و بخش تنظیمات › برنامه‌ها اضافه می‌کند؛ این کار برای حساب کاربری شما بدون نیاز به تأیید مدیر، و یا برای تمامی کاربران قابل انجام است.
-- **قابل حمل**: a single exe that runs from any folder. Settings › About and updates › **Remove Arke
+- **نصب‌کننده**: آرک را به منوی شروع و بخش تنظیمات › برنامه‌ها اضافه می‌کند؛ این کار برای حساب کاربری شما بدون نیاز به تأیید مدیر، و یا برای تمامی کاربران قابل انجام است.
+- **قابل حمل**: a single exe that runs from any folder. Settings › About and updates › **حذف آرک
   from this PC** removes it.
 
-With [Scoop](https://scoop.sh), which then keeps it up to date:
+با [Scoop](https://scoop.sh), که سپس آن را به‌روز نگه می‌دارد:
 
 ```bash
 scoop bucket add arke https://github.com/Koimsurai/scoop-bucket
@@ -146,7 +146,7 @@ scoop install arke/arke
 ```
 
 آرک تقریباً هر ساعت یک بار گیت‌هاب را برای نسخه جدید بررسی می‌کند و فقط فایل‌هایی را که با کلید خودش امضا شده‌اند نصب می‌کند. فایل‌های اجرایی برای ویندوز با کد امضا نشده‌اند، بنابراین ممکن است اسمارت‌اسکرین بار اول درخواست تأیید کند
-([step by step](https://arke.page/docs)).
+([گام‌به‌گام](https://arke.page/docs)).
 
 ### پیش‌نمایش لینوکس
 
@@ -178,28 +178,25 @@ curl -fsSL https://github.com/Koimsurai/Arke/releases/latest/download/install.sh
 </details>
 
 <details>
-<summary><b>چرا SmartScreen یا آنتی‌ویروس من در مورد آن هشدار می‌دهند؟</b></summary>
+<summary><b>چرا اسمارت‌اسکرین یا آنتی‌ویروس من در مورد آن هشدار می‌دهند؟</b></summary>
 
-فایل‌های اجرایی (exe) با کد امضا نشده‌اند و فایل‌های اجرایی (exe) امضا نشده‌ی جدید، هیچ اعتباری نزد SmartScreen ندارند. هر نسخه با چک‌سام‌های SHA-256 و اسکن VirusTotal ارائه می‌شود. `gh attestation verify arke-<version>.exe -R
-Koimsurai/Arke` confirms that an exe was built by this repository's release workflow, and you can
-build it from source yourself.
+فایل‌های اجرایی (exe) با کد امضا نشده‌اند و فایل‌های اجرایی (exe) امضا نشده‌ی جدید، هیچ اعتباری نزد اسمارت‌اسکرین ندارند. هر نسخه با چک‌سام‌های SHA-256 و اسکن ویروس‌توتال ارائه می‌شود. `gh attestation verify arke-<version>.exe -R
+Koimsurai/Arke` تأیید می‌کند که یک فایل اجرایی (exe) توسط گردش‌کار انتشارِ این مخزن ساخته شده است، و شما می‌توانید خودتان آن را از روی کد منبع بسازید.
 
-Some antivirus software blocks each new version until you allow it. If it stops the new version after
-an update, Arke puts the version you had back and says so; allow `arke.exe` and update again.
+بعضی از نرم‌افزارهای آنتی‌ویروس، هر نسخه جدید را تا زمانی که شما اجازه ندهید، مسدود می‌کنند. اگر بعد از به‌روزرسانی، نسخه جدید را متوقف کند، آرک نسخه‌ای را که داشتید، برمی‌گرداند و می‌گوید: اجازه دهید `arke.exe` و دوباره به‌روزرسانی کنید.
 
 </details>
 
 <details>
-<summary><b>Will there be a Linux or macOS version?</b></summary>
+<summary><b>آیا نسخه لینوکس یا مک‌او‌اس وجود خواهد داشت؟</b></summary>
 
-Linux is in [preview](#linux-preview). macOS comes later: a first round of research shows Arke can run
-there, but there is no date yet ([where it stands](https://github.com/Koimsurai/Arke/discussions/1314)).
+لینوکس وارد شده است [پیش‌نمایش](#linux-preview). پشتیبانی از macOS در آینده می‌آید: دور نخست بررسی‌ها نشان می‌دهد که آرک می‌تواند روی این سیستم‌عامل اجرا شود، اما هنوز تاریخی برای آن تعیین نشده است. ([where it stands](https://github.com/Koimsurai/Arke/discussions/1314)).
 
 </details>
 
 ## کارهایی که آرک انجام نخواهد داد
 
-These come up often and are settled; [the reasons and what to use instead](docs/what-arke-wont-do.md).
+این موارد اغلب پیش می‌آیند و حل‌وفصل می‌شوند.; [the reasons and what to use instead](docs/what-arke-wont-do.md).
 
 - **افزونه‌هایی که درون آرک اجرا می‌شوند.** Other programs work with it through the
   [integration API](docs/integration.md).
@@ -217,18 +214,13 @@ These come up often and are settled; [the reasons and what to use instead](docs/
 ## بازخورد
 
 **تنظیمات › درباره و به‌روزرسانی‌ها › گزارش مشکل** fills in an issue with your versions, the main
-settings and the latest log lines, with your account, computer, server and file names taken out. On
-Windows it also says how Arke is installed (folder names hidden) and its memory use, the antivirus
-products Windows Security lists and whether they are on, the antivirus file system filters, and each
-drive's type, file system, Dev Drive, BitLocker lock and free space (labels hidden). You see the exact
-text before anything is sent. If Arke won't start, the log is `%LOCALAPPDATA%\Arke\arke.log` (on
-Linux, `~/.local/state/arke/arke.log`). Ideas and wording corrections are welcome as
-[issues](https://github.com/Koimsurai/Arke/issues) too.
+تنظیمات و آخرین سطرهای ثبت‌وقایع، البته با حذف نام‌های مربوط به حساب کاربری، رایانه، سرور و فایل‌ها. در سیستم‌عامل ویندوز، اطلاعاتی شامل نحوه نصب آرک (با پنهان کردن نام پوشه‌ها) و میزان مصرف حافظه آن، فهرست محصولات آنتی‌ویروسِ شناسایی‌شده توسط امنیت ویندوز و وضعیت فعال یا غیرفعال بودن آن‌ها، فیلترهای سیستم فایلِ مرتبط با آنتی‌ویروس، و همچنین نوع هر درایو، سیستم فایل، وضعیت Dev Drive، وضعیت قفل BitLocker و فضای خالی آن (با پنهان کردن برچسب‌ها) نیز ارائه می‌شود. پیش از ارسال هرگونه داده، می‌توانید متن دقیق آن را مشاهده کنید. اگر برنامه آرک اجرا نمی‌شود، فایل ثبت‌وقایع... `%LOCALAPPDATA%\Arke\arke.log` (on
+لینوکس, `~/.local/state/arke/arke.log`). ایده‌ها و اصلاحات جمله‌بندی مورد استقبال قرار می‌گیرند.
+[مسائل](https://github.com/Koimsurai/Arke/issues) هم.
 
 ## حمایت از آرک
 
-Arke is free and open source, with no paid version, and every feature is for everyone. If you'd like to
-say thanks, you can on [Ko-fi](https://ko-fi.com/koimsurai) or, with WeChat Pay or Alipay, on
+آرک رایگان و متن‌باز است، نسخه پولی ندارد و همه ویژگی‌ها برای همه در دسترس است. اگر مایل به تشکر هستید، می‌توانید ... [Ko-fi](https://ko-fi.com/koimsurai) or, with WeChat Pay or Alipay, on
 [爱发电 (Afdian)](https://afdian.com/a/koimsurai).
 این پول فقط به ابزارهای هوش مصنوعی که آرک با آنها ساخته شده و به ماشین‌هایی که آن را روی آنها آزمایش می‌کنند، تعلق می‌گیرد. این [سیستم] هیچ چیزی را قفل‌گشایی نمی‌کند، و عدم پشتیبانی کاملاً اشکالی ندارد.
 
@@ -241,27 +233,24 @@ cargo arke                     # run
 cargo nextest run --workspace  # tests
 ```
 
-[CONTRIBUTING.md](CONTRIBUTING.md) has the conventions and the release process,
-[docs/architecture.md](docs/architecture.md) how the code is laid out.
+[CONTRIBUTING.md](CONTRIBUTING.md) دارای قراردادها و فرآیند انتشار است,
+[docs/architecture.md](docs/architecture.md) نحوه چیدمان کد.
 
 ## خط‌مشی امضای کد
 
 آرک برای دریافت قابلیت امضای کد، به بنیاد «ساین‌پث» (SignPath Foundation) درخواست داده است. نسخه‌های منتشرشده هنوز امضا نشده‌اند.
 
-Once approved: free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by
+پس از تأیید: امضای کد رایگان ارائه شده توسط [SignPath.io](https://about.signpath.io/), certificate by
 [SignPath Foundation](https://signpath.org/).
 
-- Committers and reviewers: [Koimsurai](https://github.com/Koimsurai)
-- Approvers: [Koimsurai](https://github.com/Koimsurai)
+- ثبت‌کنندگان و بازبینان: [Koimsurai](https://github.com/Koimsurai)
+- تأییدکنندگان: [Koimsurai](https://github.com/Koimsurai)
 
-Only exes built by this repository's release workflow on GitHub Actions from a tagged commit will be
-signed, and I approve each release by hand before it is signed.
+فقط فایل‌های اجرایی ساخته شده توسط گردش کار انتشار این مخزن در GitHub Actions از یک commit برچسب‌گذاری شده امضا خواهند شد و من هر نسخه را قبل از امضا، دستی تأیید می‌کنم.
 
 ## حریم خصوصی
 
-Arke doesn't collect or send any data about you or your files. It goes online only to check GitHub for
-a new version (can be turned off), to download one, and to reach the network locations you open
-yourself ([details](docs/system-changes.md#network-access)).
+آرک هیچ‌گونه داده‌ای درباره شما یا فایل‌هایتان جمع‌آوری یا ارسال نمی‌کند. این برنامه تنها در موارد زیر به اینترنت متصل می‌شود: بررسی گیت‌هاب برای یافتن نسخه جدید (که قابل غیرفعال‌سازی است)، دانلود نسخه جدید، و دسترسی به مکان‌های شبکه‌ای که خودتان آن‌ها را باز می‌کنید. ([details](docs/system-changes.md#network-access)).
 
 ## سپاس‌گزاری‌ها
 
