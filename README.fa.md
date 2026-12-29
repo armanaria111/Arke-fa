@@ -3,7 +3,7 @@
 <h1 align="center">Arke</h1>
 
 <p align="center"><b>یک کاوشگر فایل برای ویندوز که هرگز هنگ نمی‌کند.</b><br>
-GPU-rendered, written in Rust, one small exe.</p>
+رندرشده با پردازنده گرافیکی، نوشته‌شده به زبان Rust، یک فایل اجرایی (exe) کوچک.</p>
 
 <p align="center"><a href="https://arke.page"><b>arke.page</b></a> · <a href="https://arke.page/docs">راهنماها</a></p>
 
@@ -36,9 +36,9 @@ GPU-rendered, written in Rust, one small exe.</p>
 | **Installer** | [arke-setup.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke-setup.exe) | [arke-arm64-setup.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke-arm64-setup.exe) |
 | **Portable** | [arke.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke.exe) | [arke-arm64.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke-arm64.exe) |
 
-Not sure which one? Most PCs are x64. Needs Windows 10 version 1809, Windows Server 2019 or later.
+مطمئن نیستید کدام‌یک مناسب است؟ اکثر کامپیوترهای شخصی (PC) از نوع x64 هستند. به ویندوز ۱۰ نسخه ۱۸۰۹، ویندوز سرور ۲۰۱۹ یا نسخه‌های جدیدتر نیاز دارد.
 
-[All releases](https://github.com/Koimsurai/Arke/releases) · [Scoop](#install) · [Linux preview](#linux-preview)
+[تمام نسخه‌ها](https://github.com/Koimsurai/Arke/releases) · [Scoop](#install) · [پیش‌نمایش لینوکس](#linux-preview)
 
 </div>
 
@@ -48,8 +48,8 @@ Not sure which one? Most PCs are x64. Needs Windows 10 version 1809, Windows Ser
 <table align="center">
   <tr>
     <td align="center" width="25%"><h3>22 s</h3>کپی کردن ۲۰،۰۰۰ فایل کوچک<br><sub>فایل اکسپلورر: ۳.۵ دقیقه</sub></td>
-    <td align="center" width="25%"><h3>0.2 s</h3>یک پوشه شامل ۲۰٬۰۰۰ فایل به سطل بازیافت<br><sub>File Explorer: 22 s</sub></td>
-    <td align="center" width="25%"><h3>3 s</h3>to find a file anywhere on C:<br><sub>File Explorer: nothing after 90 s</sub></td>
+    <td align="center" width="25%"><h3>0.2 s</h3>یک پوشه شامل ۲۰٬۰۰۰ فایل به سطل بازیافت<br><sub>فایل اکسپلورر: 22 s</sub></td>
+    <td align="center" width="25%"><h3>3 s</h3>to find a file anywhere on C:<br><sub>فایل اکسپلورر: nothing after 90 s</sub></td>
     <td align="center" width="25%"><h3>0</h3>telemetry, accounts<br>or ads<br><sub>free and open source</sub></td>
   </tr>
 </table>
@@ -124,15 +124,15 @@ seconds):
 
 | | Arke 0.14 | For comparison |
 | --- | --- | --- |
-| Copy 20,011 files (154 MB) into another folder | 22.2 s | File Explorer: 208.1 s |
-| Send a folder of 20,011 files to the Recycle Bin | 0.2 s | File Explorer: 22.0 s |
-| Delete a folder of 20,011 files permanently (Shift+Delete) | 9.1 s | File Explorer: 35.3 s |
-| Move 20,000 files into another folder on the same drive | 33.6 s | File Explorer: 82.1 s |
-| Extract 10,019 files from a ZIP | 7.7 s | File Explorer: 120.2 s |
-| Copy 2,050 small files to a network share‡ | 21.8 s | File Explorer: 85.5 s |
-| Copy a 1 GB text log to a network share‡ | 15.8 s | File Explorer: 46.0 s |
-| Find one file anywhere on C:\* | 3.4 s | File Explorer: no result after 90 s |
-| Open a folder with 1,000,000 files† | 2.5 s, 319 MB | File Pilot 0.8.5: 3.1 s, 667 MB · File Explorer: 5.7 s |
+| Copy 20,011 files (154 MB) into another folder | 22.2 s | فایل اکسپلورر: 208.1 s |
+| Send a folder of 20,011 files to the Recycle Bin | 0.2 s | فایل اکسپلورر: 22.0 s |
+| Delete a folder of 20,011 files permanently (Shift+Delete) | 9.1 s | فایل اکسپلورر: 35.3 s |
+| Move 20,000 files into another folder on the same drive | 33.6 s | فایل اکسپلورر: 82.1 s |
+| Extract 10,019 files from a ZIP | 7.7 s | فایل اکسپلورر: 120.2 s |
+| Copy 2,050 small files to a network share‡ | 21.8 s | فایل اکسپلورر: 85.5 s |
+| Copy a 1 GB text log to a network share‡ | 15.8 s | فایل اکسپلورر: 46.0 s |
+| Find one file anywhere on C:\* | 3.4 s | فایل اکسپلورر: no result after 90 s |
+| Open a folder with 1,000,000 files† | 2.5 s, 319 MB | File Pilot 0.8.5: 3.1 s, 667 MB · فایل اکسپلورر: 5.7 s |
 | Index a ReFS drive (1.3 million items) from scratch | 10.2 s | Everything 1.4.1: 118 s |
 
 All on one PC with company-managed antivirus, which slows every program down. With Microsoft Defender
@@ -164,7 +164,7 @@ Arke checks GitHub for a new version about once an hour and installs only files 
 key. The exes aren't code-signed for Windows, so SmartScreen may ask for confirmation the first time
 ([step by step](https://arke.page/docs)).
 
-### Linux preview
+### پیش‌نمایش لینوکس
 
 Arke runs on Linux too, as a preview that comes with the release candidates for now: X11 and Wayland,
 x86_64 and ARM64. This installs it in your home folder, without root:
