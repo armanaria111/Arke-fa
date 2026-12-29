@@ -1,4 +1,4 @@
-<p align="center"><img src="crates/app/assets/brand/arke.svg" width="96" alt="Arke logo"></p>
+<p align="center"><img src="crates/app/assets/brand/arke.svg" width="96" alt="لوگوی آرک"></p>
 
 <h1 align="center">آرک</h1>
 
@@ -16,15 +16,15 @@
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/358399"><picture><source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/358399/daily?language=Rust&theme=dark"><img src="https://trendshift.io/api/badge/trendshift/repositories/358399/daily?language=Rust" width="250" height="55" alt="Trendshift: #1 Rust repository of the day"></picture></a>
-  <a href="https://upstar.dev/r/Koimsurai/Arke"><picture><source media="(prefers-color-scheme: dark)" srcset="https://upstar.dev/badge/Koimsurai/Arke/award/windows-dark.svg"><img src="https://upstar.dev/badge/Koimsurai/Arke/award/windows.svg" width="250" height="55" alt="Upstar, Windows: #1 riser of the week"></picture></a>
+  <a href="https://trendshift.io/repositories/358399"><picture><source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/358399/daily?language=Rust&theme=dark"><img src="https://trendshift.io/api/badge/trendshift/repositories/358399/daily?language=Rust" width="250" height="55" alt="تغییر روند: مخزن شماره ۱ زبان Rust در امروز"></picture></a>
+  <a href="https://upstar.dev/r/Koimsurai/Arke"><picture><source media="(prefers-color-scheme: dark)" srcset="https://upstar.dev/badge/Koimsurai/Arke/award/windows-dark.svg"><img src="https://upstar.dev/badge/Koimsurai/Arke/award/windows.svg" width="250" height="55" alt="آپ‌استار، ویندوز: برترین صعودکننده هفته"></picture></a>
 </p>
 
-<p align="center"><b>انگلیسی</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.fr.md">Français</a> · <a href="README.ko.md">한국어</a></p>
+<p align="center"><b>انگلیسی</b> · <a href="README.zh-CN.md">چینی ساده‌شده</a> · <a href="README.zh-TW.md">چینی سنتی</a> · <a href="README.ja.md">ژاپنی</a> · <a href="README.de.md">آلمانی</a> · <a href="README.es.md">اسپانیایی</a> · <a href="README.pt-BR.md">پرتغالی‌ها (برزیل)</a> · <a href="README.ru.md">روسی</a> · <a href="README.fr.md">فرانسوی</a> · <a href="README.ko.md">کره‌ای</a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.webp">
-  <img src=".github/assets/hero.webp" alt="Arke showing a folder with the preview pane and its context menu">
+  <img src=".github/assets/hero.webp" alt="آرک در حال نمایش یک پوشه به همراه پنل پیش‌نمایش و منوی زمینه‌ای آن">
 </picture>
 
 <div align="center">
@@ -43,8 +43,7 @@
 </div>
 
 > [!Important]
-> Arke is published only here on [GitHub Releases](https://github.com/Koimsurai/Arke/releases) and through the [Scoop bucket](https://github.com/Koimsurai/scoop-bucket), with a mirror on [SourceForge](https://sourceforge.net/projects/arke/). [arke.page](https://arke.page) is the official website, and its download buttons lead to those same GitHub releases. Other sites aren't run by me, and their files don't match the official releases; `arke-explorer.com` and `github.com/arke-file-explorer` [serve malware](https://github.com/Koimsurai/Arke/issues/1034). Every release lists SHA-256 checksums to check against, and Arke never asks for administrator rights when it first starts.
-
+> آرک فقط در اینجا منتشر می‌شود [GitHub Releases](https://github.com/Koimsurai/Arke/releases) and through the [Scoop bucket](https://github.com/Koimsurai/scoop-bucket), with a mirror on [SourceForge](https://sourceforge.net/projects/arke/). [arke.page](https://arke.page) این وب‌سایت رسمی است و دکمه‌های دانلود آن به همان نسخه‌های منتشرشده در گیت‌هاب منتهی می‌شوند. سایر سایت‌ها توسط من اداره نمی‌شوند و فایل‌های موجود در آن‌ها با نسخه‌های رسمی مطابقت ندارند؛ `arke-explorer.com` و `github.com/arke-file-explorer` [serve malware](https://github.com/Koimsurai/Arke/issues/1034). برای هر نسخه، مجموع‌های کنترلی (checksums) از نوع SHA-256 جهت بررسی و تطبیق ارائه شده است و آرک نیز هنگام اولین اجرا، هرگز درخواست دسترسی‌های مدیریتی نمی‌کند.
 <table align="center">
   <tr>
     <td align="center" width="25%"><h3>22 s</h3>کپی کردن ۲۰،۰۰۰ فایل کوچک<br><sub>فایل اکسپلورر: ۳.۵ دقیقه</sub></td>
@@ -70,12 +69,12 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/layout-editor-dark.webp"><img src=".github/assets/layout-editor.webp" alt="Dragging the Delete button from the toolbar into the layout editor's bin"></picture><br><b>ویرایشگر چیدمان</b><br>دکمه‌های نوار ابزار و بخش‌های نوار کناری را درون پنجره جابه‌جا کنید و مواردی را که استفاده نمی‌کنید، پنهان نمایید.</td>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/photos-dark.webp"><img src=".github/assets/photos.webp" alt="Scrolling through the Photos view, the months and years beside it"></picture><br><b>نمای عکس‌ها</b><br>تصاویر با شکل‌های خاص خودشان، بدون هیچ‌گونه برش، همراه با ماه‌ها و سال‌ها در کنارشان.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/layout-editor-dark.webp"><img src=".github/assets/layout-editor.webp" alt="کشیدن دکمه حذف از نوار ابزار به داخل سطل زباله در ویرایشگر طرح‌بندی"></picture><br><b>ویرایشگر چیدمان</b><br>دکمه‌های نوار ابزار و بخش‌های نوار کناری را درون پنجره جابه‌جا کنید و مواردی را که استفاده نمی‌کنید، پنهان نمایید.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/photos-dark.webp"><img src=".github/assets/photos.webp" alt="با مرور نمای عکس‌ها، ماه‌ها و سال‌ها در کنار آن دیده می‌شوند"></picture><br><b>نمای عکس‌ها</b><br>تصاویر با شکل‌های خاص خودشان، بدون هیچ‌گونه برش، همراه با ماه‌ها و سال‌ها در کنارشان.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/split-view-dark.webp"><img src=".github/assets/split-view.webp" alt="Two folders side by side, details on the left and icons on the right"></picture><br><b>نمای تقسیم‌شده</b><br>دو پوشه در کنار یکدیگر که می‌توان آن‌ها را به‌صورت همگام مرور یا با هم مقایسه کرد. در بخش بالایی، هر طرف زبانه‌های مختص به خود را دارد.</td>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/quick-look-dark.webp"><img src=".github/assets/quick-look.webp" alt="Quick Look showing a Markdown file"></picture><br><b>نگاهی اجمالی</b><br>Space previews images, camera raw files, PDF, Office, Markdown, code, archives, videos and audio.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/split-view-dark.webp"><img src=".github/assets/split-view.webp" alt="دو پوشه در کنار هم؛ جزئیات در سمت چپ و آیکون‌ها در سمت راست"></picture><br><b>نمای تقسیم‌شده</b><br>دو پوشه در کنار یکدیگر که می‌توان آن‌ها را به‌صورت همگام مرور یا با هم مقایسه کرد. در بخش بالایی، هر طرف زبانه‌های مختص به خود را دارد.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/quick-look-dark.webp"><img src=".github/assets/quick-look.webp" alt="نمایش یک فایل مارک‌داون در نگاهی اجمالی"></picture><br><b>نگاهی اجمالی</b><br>فضای پیش‌نمایشی از تصاویر، فایل‌های خام دوربین، PDF، اسناد آفیس، فایل‌های Markdown، کدها، فایل‌های آرشیو، ویدیوها و فایل‌های صوتی ارائه می‌دهد.</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/tags-dark.webp"><img src=".github/assets/tags.webp" alt="Pointing at a tag, and the files that have it stand out"></picture><br><b>برچسب‌ها</b><br>هر شماره‌ای روی یک فایل یا پوشه، با کشیدن یا از منو. روی یک برچسب اشاره کنید تا ببینید چه چیزی آن را دارد، یا آن را جستجو کنید.</td>
@@ -102,15 +101,15 @@
 
 ## عملکرد
 
-<p align="center"><img src=".github/assets/responsive.gif" alt="Arke on a folder of 100,000 files: scrolling, reversing the sort and opening search while it lists them, then reporting an offline server while browsing goes on (real time)"></p>
+<p align="center"><img src=".github/assets/responsive.gif" alt="عملکرد آرک روی پوشه‌ای شامل ۱۰۰,۰۰۰ فایل: پیمایش لیست، معکوس کردن ترتیب مرتب‌سازی و باز کردن بخش جستجو در حین فهرست‌شدن فایل‌ها؛ و در ادامه، گزارش وضعیت «آفلاین» بودن یک سرور، آن هم در حالی که مرور فایل‌ها (به‌صورت بلادرنگ) همچنان ادامه دارد."></p>
 
 در کنار هم، روی یک رایانه و با استفاده از فایل‌های یکسان؛ زمان‌گیری برای هر مورد از لحظه فشردن کلید آغاز شده است (زمان‌سنج‌ها ثانیه‌های واقعی را نشان می‌دهند):
 
-<p align="center"><img src=".github/assets/copy-compare.gif" alt="Copying a folder of 20,011 files (154 MB) into another folder: Arke in 22.2 s, File Explorer in 208.1 s (8× speed; the timers show real seconds)"><br><sub>کپی کردن ۲۰٬۰۱۱ فایل (۱۵۴ مگابایت) به پوشه‌ای دیگر · سرعت ۸ برابر</sub></p>
+<p align="center"><img src=".github/assets/copy-compare.gif" alt="کپی کردن پوشه‌ای شامل ۲۰٬۰۱۱ فایل (۱۵۴ مگابایت) به پوشه‌ای دیگر: آرک در ۲۲٫۲ ثانیه، فایل اکسپلورر در ۲۰۸٫۱ ثانیه (۸ برابر سریع‌تر؛ زمان‌سنج‌ها ثانیه‌های واقعی را نشان می‌دهند)"><br><sub>کپی کردن ۲۰٬۰۱۱ فایل (۱۵۴ مگابایت) به پوشه‌ای دیگر · سرعت ۸ برابر</sub></p>
 
-<p align="center"><img src=".github/assets/delete-compare.gif" alt="Sending a folder of 20,011 files to the Recycle Bin: Arke in 0.2 s, File Explorer in 22.0 s (2× speed; the timers show real seconds)"><br><sub>انتقال آن پوشه به سطل بازیافت · سرعت ۲ برابر</sub></p>
+<p align="center"><img src=".github/assets/delete-compare.gif" alt="انتقال پوشه‌ای شامل ۲۰٬۰۱۱ فایل به سطل بازیافت: آرک در ۰٫۲ ثانیه، تنظیمات › برنامه‌ها در ۲۲٫۰ ثانیه (۲ برابر سرعت؛ زمان‌سنج‌ها ثانیه‌های واقعی را نشان می‌دهند)"><br><sub>انتقال آن پوشه به سطل بازیافت · سرعت ۲ برابر</sub></p>
 
-<p align="center"><img src=".github/assets/search-compare.gif" alt="Searching all of C: for mintty.exe, outside the folders Windows Search indexes: Arke finds it in 3.4 s, File Explorer has no result after 90 s (6× speed; the timers show real seconds)"><br><sub>پیدا کردن یک فایل در هر کجای C: · سرعت ۶ برابر</sub></p>
+<p align="center"><img src=".github/assets/search-compare.gif" alt="جستجوی تمام فایل‌های C:‎ برای یافتن فایل mintty.exe، خارج از پوشه‌های فهرست‌شده‌ی جستجوی ویندوز: Arke آن را در عرض ۳.۴ ثانیه پیدا می‌کند، فایل اکسپلورر پس از ۹۰ ثانیه هیچ نتیجه‌ای ندارد (سرعت ۶ برابر؛ تایمرها ثانیه‌های واقعی را نشان می‌دهند)"><br><sub>پیدا کردن یک فایل در هر کجای C: · سرعت ۶ برابر</sub></p>
 
 | | آرک 0.14 | برای مقایسه |
 | --- | --- | --- |
@@ -127,15 +126,15 @@
 
 همه روی یک کامپیوتر، همراه با آنتی‌ویروسی که توسط شرکت مدیریت می‌شود و سرعت اجرای تمام برنامه‌ها را کاهش می‌دهد. اما با استفاده از مایکروسافت دیفندر به‌تنهایی، شکاف‌های امنیتی کمتر خواهند بود.: [اعداد از یک رایانه دیگر](docs/benchmarks.md#with-microsoft-defender-alone).<br>
 \* در خارج از پوشه‌هایی که توسط جستجوی ویندوز نمایه‌سازی می‌شوند، فایل اکسپلورر بسیار سریع‌تر عمل می‌کند.<br>
-† هنگام هر بار اجرا، ۲ تا ۴ ثانیه طول می‌کشید تا پنجره‌ی آرک ظاهر شود، چرا که آنتی‌ویروس آن را بررسی می‌کرد. مدت‌زمانِ سپری‌شده از لحظه‌ی ظاهر شدن پنجره تا نمایش فهرست کامل عبارت بود از: ۰.۳ ثانیه برای آرک، ۲.۷ ثانیه برای File Pilot و ۵.۳ ثانیه برای File Explorer.<br>
+† هنگام هر بار اجرا، ۲ تا ۴ ثانیه طول می‌کشید تا پنجره‌ی آرک ظاهر شود، چرا که آنتی‌ویروس آن را بررسی می‌کرد. مدت‌زمانِ سپری‌شده از لحظه‌ی ظاهر شدن پنجره تا نمایش فهرست کامل عبارت بود از: ۰.۳ ثانیه برای آرک، ۲.۷ ثانیه برای File Pilot و ۵.۳ ثانیه برای فایل اکسپلورر.<br>
 ‡ اشتراک‌گذاری ویندوز روی لپ‌تاپ از طریق وای‌فای (حدود ۲۰ مگابایت بر ثانیه). آرک چندین فایل را به‌طور همزمان کپی می‌کند و فشرده‌سازی SMB را درخواست می‌کند که بیشتر به متن کمک می‌کند؛ فایل‌های فشرده‌شده قبلی حجم کمتری دارند.<br>
-[How this was measured](docs/benchmarks.md)
+[نحوه اندازه‌گیری این مورد](docs/benchmarks.md)
 
 ## Install
 
 هر دو فایل دانلودی، آرک یکسانی هستند و از ویژگی‌ها و به‌روزرسانی‌های مشابهی برخوردارند:
 
-- **نصب‌کننده**: آرک را به منوی Start و بخش Settings › Apps اضافه می‌کند؛ این کار برای حساب کاربری شما بدون نیاز به تأیید مدیر، و یا برای تمامی کاربران قابل انجام است.
+- **نصب‌کننده**: آرک را به منوی Start و بخش تنظیمات › برنامه‌ها اضافه می‌کند؛ این کار برای حساب کاربری شما بدون نیاز به تأیید مدیر، و یا برای تمامی کاربران قابل انجام است.
 - **قابل حمل**: a single exe that runs from any folder. Settings › About and updates › **Remove Arke
   from this PC** removes it.
 
@@ -179,10 +178,9 @@ curl -fsSL https://github.com/Koimsurai/Arke/releases/latest/download/install.sh
 </details>
 
 <details>
-<summary><b>Why does SmartScreen or my antivirus warn about it?</b></summary>
+<summary><b>چرا SmartScreen یا آنتی‌ویروس من در مورد آن هشدار می‌دهند؟</b></summary>
 
-The exes aren't code-signed, and a new unsigned exe has no reputation with SmartScreen. Each release
-comes with SHA-256 checksums and a VirusTotal scan, `gh attestation verify arke-<version>.exe -R
+فایل‌های اجرایی (exe) با کد امضا نشده‌اند و فایل‌های اجرایی (exe) امضا نشده‌ی جدید، هیچ اعتباری نزد SmartScreen ندارند. هر نسخه با چک‌سام‌های SHA-256 و اسکن VirusTotal ارائه می‌شود. `gh attestation verify arke-<version>.exe -R
 Koimsurai/Arke` confirms that an exe was built by this repository's release workflow, and you can
 build it from source yourself.
 
