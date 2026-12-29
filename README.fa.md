@@ -1,6 +1,6 @@
 <p align="center"><img src="crates/app/assets/brand/arke.svg" width="96" alt="Arke logo"></p>
 
-<h1 align="center">Arke</h1>
+<h1 align="center">آرک</h1>
 
 <p align="center"><b>یک کاوشگر فایل برای ویندوز که هرگز هنگ نمی‌کند.</b><br>
 رندرشده با پردازنده گرافیکی، نوشته‌شده به زبان Rust، یک فایل اجرایی (exe) کوچک.</p>
@@ -33,8 +33,8 @@
 
 | | x64 | ARM64 |
 | --- | --- | --- |
-| **Installer** | [arke-setup.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke-setup.exe) | [arke-arm64-setup.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke-arm64-setup.exe) |
-| **Portable** | [arke.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke.exe) | [arke-arm64.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke-arm64.exe) |
+| **نصب‌کننده** | [arke-setup.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke-setup.exe) | [arke-arm64-setup.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke-arm64-setup.exe) |
+| **قابل حمل** | [arke.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke.exe) | [arke-arm64.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke-arm64.exe) |
 
 مطمئن نیستید کدام‌یک مناسب است؟ اکثر کامپیوترهای شخصی (PC) از نوع x64 هستند. به ویندوز ۱۰ نسخه ۱۸۰۹، ویندوز سرور ۲۰۱۹ یا نسخه‌های جدیدتر نیاز دارد.
 
@@ -42,7 +42,7 @@
 
 </div>
 
-> [!IMPORTANT]
+> [!مهم]
 > Arke is published only here on [GitHub Releases](https://github.com/Koimsurai/Arke/releases) and through the [Scoop bucket](https://github.com/Koimsurai/scoop-bucket), with a mirror on [SourceForge](https://sourceforge.net/projects/arke/). [arke.page](https://arke.page) is the official website, and its download buttons lead to those same GitHub releases. Other sites aren't run by me, and their files don't match the official releases; `arke-explorer.com` and `github.com/arke-file-explorer` [serve malware](https://github.com/Koimsurai/Arke/issues/1034). Every release lists SHA-256 checksums to check against, and Arke never asks for administrator rights when it first starts.
 
 <table align="center">
@@ -106,17 +106,17 @@
 
 در کنار هم، روی یک رایانه و با استفاده از فایل‌های یکسان؛ زمان‌گیری برای هر مورد از لحظه فشردن کلید آغاز شده است (زمان‌سنج‌ها ثانیه‌های واقعی را نشان می‌دهند):
 
-<p align="center"><img src=".github/assets/copy-compare.gif" alt="Copying a folder of 20,011 files (154 MB) into another folder: Arke in 22.2 s, File Explorer in 208.1 s (8× speed; the timers show real seconds)"><br><sub>Copying 20,011 files (154 MB) into another folder · 8× speed</sub></p>
+<p align="center"><img src=".github/assets/copy-compare.gif" alt="Copying a folder of 20,011 files (154 MB) into another folder: Arke in 22.2 s, File Explorer in 208.1 s (8× speed; the timers show real seconds)"><br><sub>کپی کردن ۲۰٬۰۱۱ فایل (۱۵۴ مگابایت) به پوشه‌ای دیگر · سرعت ۸ برابر</sub></p>
 
-<p align="center"><img src=".github/assets/delete-compare.gif" alt="Sending a folder of 20,011 files to the Recycle Bin: Arke in 0.2 s, File Explorer in 22.0 s (2× speed; the timers show real seconds)"><br><sub>Sending that folder to the Recycle Bin · 2× speed</sub></p>
+<p align="center"><img src=".github/assets/delete-compare.gif" alt="Sending a folder of 20,011 files to the Recycle Bin: Arke in 0.2 s, File Explorer in 22.0 s (2× speed; the timers show real seconds)"><br><sub>انتقال آن پوشه به سطل بازیافت · سرعت ۲ برابر</sub></p>
 
-<p align="center"><img src=".github/assets/search-compare.gif" alt="Searching all of C: for mintty.exe, outside the folders Windows Search indexes: Arke finds it in 3.4 s, File Explorer has no result after 90 s (6× speed; the timers show real seconds)"><br><sub>Finding one file anywhere on C: · 6× speed</sub></p>
+<p align="center"><img src=".github/assets/search-compare.gif" alt="Searching all of C: for mintty.exe, outside the folders Windows Search indexes: Arke finds it in 3.4 s, File Explorer has no result after 90 s (6× speed; the timers show real seconds)"><br><sub>پیدا کردن یک فایل در هر کجای C: · سرعت ۶ برابر</sub></p>
 
-| | Arke 0.14 | For comparison |
+| | آرک 0.14 | برای مقایسه |
 | --- | --- | --- |
-| Copy 20,011 files (154 MB) into another folder | 22.2 s | فایل اکسپلورر: 208.1 s |
-| Send a folder of 20,011 files to the Recycle Bin | 0.2 s | فایل اکسپلورر: 22.0 s |
-| Delete a folder of 20,011 files permanently (Shift+Delete) | 9.1 s | فایل اکسپلورر: 35.3 s |
+| کپی کردن ۲۰٬۰۱۱ فایل (۱۵۴ مگابایت) به پوشه‌ای دیگر | 22.2 s | فایل اکسپلورر: 208.1 s |
+| یک پوشه شامل ۲۰٬۰۱۱ فایل را به سطل بازیافت بفرستید. | 0.2 s | فایل اکسپلورر: 22.0 s |
+| حذف دائمی پوشه‌ای شامل ۲۰٬۰۱۱ فایل (Shift+Delete) | 9.1 s | فایل اکسپلورر: 35.3 s |
 | Move 20,000 files into another folder on the same drive | 33.6 s | فایل اکسپلورر: 82.1 s |
 | Extract 10,019 files from a ZIP | 7.7 s | فایل اکسپلورر: 120.2 s |
 | Copy 2,050 small files to a network share‡ | 21.8 s | فایل اکسپلورر: 85.5 s |
@@ -205,26 +205,26 @@ there, but there is no date yet ([where it stands](https://github.com/Koimsurai/
 
 </details>
 
-## What Arke won't do
+## کارهایی که آرک انجام نخواهد داد
 
 These come up often and are settled; [the reasons and what to use instead](docs/what-arke-wont-do.md).
 
-- **Plugins that run inside Arke.** Other programs work with it through the
+- **افزونه‌هایی که درون آرک اجرا می‌شوند.** Other programs work with it through the
   [integration API](docs/integration.md).
-- **Put code into other programs by default.** Replacing their Open and Save dialogs would need it;
+- **به‌طور پیش‌فرض، کد را در برنامه‌های دیگر قرار دهید.** Replacing their Open and Save dialogs would need it;
   [where that stands](https://github.com/Koimsurai/Arke/discussions/1288).
-- **Run as administrator on its own.** Only the operation that needs it asks.
-- **Special support for a single program.**
-- **Windows' own context menu** in place of Arke's. Other programs' items are in Arke's menu too, all in
+- **به‌صورت جداگانه با دسترسی مدیر اجرا کنید.** Only the operation that needs it asks.
+- **پشتیبانی ویژه برای یک برنامه واحد.**
+- **منوی زمینه‌ای خودِ ویندوز** in place of Arke's. Other programs' items are in Arke's menu too, all in
   the first level if you like.
-- **Network access you didn't ask for**, or telemetry.
-- **A web browser** inside Arke.
-- **A setting for every preference**, or **anything that makes Arke slower**.
-- **Pull requests**, until around 1.0.
+- **دسترسی به شبکه‌ای که درخواست نکرده‌اید**, or telemetry.
+- **یک مرورگر وب** inside Arke.
+- **محیطی متناسب با هر سلیقه**, or **anything that makes Arke slower**.
+- **درخواست‌های ادغام**, until around 1.0.
 
-## Feedback
+## بازخورد
 
-**Settings › About and updates › Report a problem** fills in an issue with your versions, the main
+**تنظیمات › درباره و به‌روزرسانی‌ها › گزارش مشکل** fills in an issue with your versions, the main
 settings and the latest log lines, with your account, computer, server and file names taken out. On
 Windows it also says how Arke is installed (folder names hidden) and its memory use, the antivirus
 products Windows Security lists and whether they are on, the antivirus file system filters, and each
@@ -233,17 +233,16 @@ text before anything is sent. If Arke won't start, the log is `%LOCALAPPDATA%\Ar
 Linux, `~/.local/state/arke/arke.log`). Ideas and wording corrections are welcome as
 [issues](https://github.com/Koimsurai/Arke/issues) too.
 
-## Supporting Arke
+## حمایت از آرک
 
 Arke is free and open source, with no paid version, and every feature is for everyone. If you'd like to
 say thanks, you can on [Ko-fi](https://ko-fi.com/koimsurai) or, with WeChat Pay or Alipay, on
 [爱发电 (Afdian)](https://afdian.com/a/koimsurai).
-The money goes only to the AI tools Arke is built with and to machines to test it on. It unlocks nothing,
-and not supporting is completely fine.
+این پول فقط به ابزارهای هوش مصنوعی که آرک با آنها ساخته شده و به ماشین‌هایی که آن را روی آنها آزمایش می‌کنند، تعلق می‌گیرد. این [سیستم] هیچ چیزی را قفل‌گشایی نمی‌کند، و عدم پشتیبانی کاملاً اشکالی ندارد.
 
-## Building from source
+## ساخت از روی سورس
 
-You need Windows 10 or 11, the MSVC build tools and rustup.
+به ویندوز ۱۰ یا ۱۱، ابزارهای ساخت MSVC و rustup نیاز دارید.
 
 ```bash
 cargo arke                     # run
@@ -253,9 +252,9 @@ cargo nextest run --workspace  # tests
 [CONTRIBUTING.md](CONTRIBUTING.md) has the conventions and the release process,
 [docs/architecture.md](docs/architecture.md) how the code is laid out.
 
-## Code signing policy
+## خط‌مشی امضای کد
 
-Arke is applying to SignPath Foundation for code signing. Releases aren't signed yet.
+آرک برای دریافت قابلیت امضای کد، به بنیاد «ساین‌پث» (SignPath Foundation) درخواست داده است. نسخه‌های منتشرشده هنوز امضا نشده‌اند.
 
 Once approved: free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by
 [SignPath Foundation](https://signpath.org/).
@@ -266,13 +265,13 @@ Once approved: free code signing provided by [SignPath.io](https://about.signpat
 Only exes built by this repository's release workflow on GitHub Actions from a tagged commit will be
 signed, and I approve each release by hand before it is signed.
 
-## Privacy
+## حریم خصوصی
 
 Arke doesn't collect or send any data about you or your files. It goes online only to check GitHub for
 a new version (can be turned off), to download one, and to reach the network locations you open
 yourself ([details](docs/system-changes.md#network-access)).
 
-## Acknowledgements
+## سپاس‌گزاری‌ها
 
 Arke is built on [GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui), the UI framework
 of the Zed editor. The search syntax follows [Everything](https://www.voidtools.com/), the look owes a
@@ -291,15 +290,15 @@ It is listed in [awesome-rust](https://github.com/rust-unofficial/awesome-rust),
 [awesome-gpui](https://github.com/zed-industries/awesome-gpui) and on
 [AlternativeTo](https://alternativeto.net/software/arke/about/).
 
-## The name
+## نام
 
-Arke (AR-kee) is the twin sister of Iris, the Greek goddess of the rainbow and messenger of the gods.
-I first wanted to call it Iris: fast, beautiful, and always carrying things from one place to another.
-But everyone already knows Iris. Arke had shimmering wings too, until she sided with the Titans and
-Zeus took them away. Some say she is the second, fainter rainbow beside her sister's, so look for her
-next time you see a double one. The name is also a nod to the Arc browser.
+آرک (AR-kee) خواهر دوقلوی ایریس، الهه یونانی رنگین‌کمان و پیام‌آور خدایان است.
 
-## Star history
+اول می‌خواستم اسمش را ایریس بگذارم: سریع، زیبا و همیشه در حال حمل چیزها از جایی به جای دیگر.
+
+اما همه از قبل ایریس را می‌شناسند. آرک هم بال‌های درخشانی داشت، تا اینکه به تایتان‌ها پیوست و زئوس آنها را از او گرفت. برخی می‌گویند او دومین رنگین‌کمان کم‌نورتر در کنار رنگین‌کمان خواهرش است، بنابراین دفعه بعد که یک رنگین‌کمان دوتایی دیدید، به دنبال او بگردید. این نام همچنین اشاره‌ای به مرورگر آرک است.
+
+## تاریخچه ستاره‌ها
 
 <a href="https://www.star-history.com/#Koimsurai/Arke&Date">
   <picture>
@@ -308,7 +307,7 @@ next time you see a double one. The name is also a nod to the Arc browser.
   </picture>
 </a>
 
-## License
+## مجوز
 
 [AGPL-3.0](LICENSE). Third-party notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), the
 dependencies' license texts in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
