@@ -7,37 +7,37 @@
 گزارش اشکالات، ایده‌ها و بازخوردها بسیار مورد استقبال قرار می‌گیرند، زیرا
 [مسائل](https://github.com/Koimsurai/Arke/issues), و پرسش‌هایی در
 [بحث‌ها](https://github.com/Koimsurai/Arke/discussions). اگر کسی همان چیز را درخواست می‌کرد
-already, add a 👍 to that issue instead of opening a new one: the pinned
+در آن مورد (issue) — که در بالا سنجاق شده است — به‌جای ایجاد یک مورد جدید، یک 👍 اضافه کنید.
 [پردرخواست‌ترین قابلیت‌ها](https://github.com/Koimsurai/Arke/issues/1716) are counted from those.
 یادداشت‌های زیر برای ساختن آرک توسط خودتان یا کار روی fork در نظر گرفته شده‌اند.
 
-## Pull requests
+## درخواست‌های ادغام
 
-I'm not accepting pull requests right now; they are closed automatically. Arke is a one-person
-project, and I want to be able to stand behind every line in it: understand it, test it on my own
-machine, and keep the same standard everywhere. Reviewing outside code properly takes me longer
-than writing it, and it's hard to tell whether a contributor understands the code they're sending.
-I plan to open them around 1.0.
+من الان درخواست‌های pull را قبول نمی‌کنم؛ آنها به طور خودکار بسته می‌شوند. آرک یک تیم تک نفره است.
+پروژه، و می‌خواهم بتوانم پای تک‌تک سطرهای آن بایستم: آن‌ها را درک کنم و خودم آن‌ها را بیازمایم.
+...ماشین، و حفظ استانداردی یکسان در همه جا. بررسی صحیح کدهای خارجی برای من زمان بیشتری می‌برد.
+...نسبت به نوشتن آن، و تشخیص اینکه آیا مشارکت‌کننده کدی را که ارسال می‌کند درک کرده است یا خیر، دشوار است.
+قصد دارم حدود ساعت ۱ آن‌ها را باز کنم.
 
-What helps most is an issue: a bug with the steps to reproduce it (Settings › About and updates ›
-Report a problem copies the version and the recent log for you), or an idea with what you are
-trying to do. If you have found the cause in the code, say where in the issue; that is often most
-of the fix.
+چیزی که بیشترین کمک را می‌کند، یک مشکل است: یک اشکال در مراحل ایجاد مجدد آن (تنظیمات › درباره و به‌روزرسانی‌ها ›
+گزارش مشکل (که نسخه و لاگ‌های اخیر را برای شما کپی می‌کند)، یا مطرح کردن یک ایده در مورد آنچه در حال کار روی آن هستید.
+اگر علت را در کد پیدا کرده‌اید، بگویید مشکل در کجای آن است؛ این اغلب بیشترین اهمیت را دارد.
+از اصلاح.
 
-## Translations
+## ترجمه‌ها
 
-Arke's languages are translated with AI and checked by hand, so corrections from people who speak
-them are the most useful help there is. Use the
-[translation form](https://github.com/Koimsurai/Arke/issues/new?template=translation.yml): which
-language, where in Arke, what it says now and what it should say. Several small fixes in one
-language can go in one issue.
+زبان‌های آرک با هوش مصنوعی ترجمه و با دست بررسی می‌شوند، بنابراین اصلاحات از سوی افرادی که صحبت می‌کنند
+آنها مفیدترین کمکی هستند که وجود دارد. از
+[فرم ترجمه](https://github.com/Koimsurai/Arke/issues/new?template=translation.yml): which
+زبان، کجای آرک، الان چی میگه و چی باید بگه. چندین اصلاح کوچک در یک اصلاحیه
+زبان می‌تواند در یک موضوع خاص مطرح شود.
 
-Translations aren't taken from forks or patches, for the same reason as pull requests: every text
-has to stay in the same files, with the same checks, as the rest. When a new language comes, the
-people who asked for it are asked to read it in the release candidate, and their corrections go in
-before the stable release.
+ترجمه‌ها از فورک‌ها یا پچ‌ها گرفته نمی‌شوند، به همان دلیلی که درخواست‌های pull مطرح شدند: هر متنی
+باید در همان فایل‌ها، با همان بررسی‌ها، مانند بقیه باقی بماند. وقتی یک زبان جدید می‌آید،
+از کسانی که درخواست آن را داشتند خواسته شده است که آن را در نسخهٔ نامزد انتشار بررسی کنند و اصلاحاتشان اعمال خواهد شد.
+پیش از انتشار نسخه پایدار.
 
-## Development
+## توسعه
 
 ```bash
 cargo arke                     # run
@@ -46,7 +46,7 @@ cargo lint                     # clippy with -D warnings
 cargo fmt --all
 ```
 
-Tests run with [cargo-nextest](https://nexte.st) (`cargo install cargo-nextest --locked`).
+آزمون‌های اجراشده با [cargo-nextest](https://nexte.st) (`cargo install cargo-nextest --locked`).
 CI runs on pushes to `main` and on pull requests: fmt, [typos](https://github.com/crate-ci/typos)
 (spelling), [cargo-shear](https://github.com/Boshen/cargo-shear) (unused dependencies), clippy,
 tests and `cargo deny`. Run the same checks locally with `typos` and `cargo shear`
@@ -186,11 +186,11 @@ x64 and `arke-<version>-arm64.exe`, each with a `.sha256` used by the updater, r
 of everything in the exe, with [cargo-about](https://github.com/EmbarkStudios/cargo-about)
 (`cargo install cargo-about --locked --features cli`; `about.toml` mirrors the `deny.toml`
 allowlist); the exe embeds it for Settings › About › Licenses. `cargo xtask licenses` does only
-that step; commit the file when dependencies change.
+آن مرحله؛ هنگامی که وابستگی‌ها تغییر می‌کنند، فایل را ثبت (commit) کنید.
 ARM64 needs the MSVC ARM64 build tools; `--arch x64` builds only x64. `cargo xtask publish <channel>` uploads to the repo in
 `release.toml` and needs `GITHUB_TOKEN`; with `--prebuilt` it uploads what is already in `dist/`
 instead of building. Each published file has a `.sha256` and a minisign `.minisig` (signed with
-`MINISIGN_SECRET_KEY`; the public key is in `crates/app/src/update_sig.rs`), and a stable release's
-copies under names without the version (`arke.exe`, `arke-arm64.exe`, `arke-setup.exe`,
-`arke-arm64-setup.exe`, the README's download links) have their own `.sha256` and `.minisig`, so a
-download through those links can be verified too (`minisign -Vm arke.exe -P <public key>`).
+`MINISIGN_SECRET_KEY`; کلید عمومی در ... قرار دارد `crates/app/src/update_sig.rs`), و یک نسخه پایدار
+نسخه‌هایی با نام‌هایی که فاقد نسخه هستند (`arke.exe`, `arke-arm64.exe`, `arke-setup.exe`,
+`arke-arm64-setup.exe`, لینک‌های دانلود README) خودشان را دارند `.sha256` , `.minisig`, پس یک
+دانلود از طریق آن لینک‌ها نیز قابل‌تأیید است. (`minisign -Vm arke.exe -P <public key>`).
