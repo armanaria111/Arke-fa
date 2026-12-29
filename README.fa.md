@@ -42,7 +42,7 @@
 
 </div>
 
-> [!مهم]
+> [!Important]
 > Arke is published only here on [GitHub Releases](https://github.com/Koimsurai/Arke/releases) and through the [Scoop bucket](https://github.com/Koimsurai/scoop-bucket), with a mirror on [SourceForge](https://sourceforge.net/projects/arke/). [arke.page](https://arke.page) is the official website, and its download buttons lead to those same GitHub releases. Other sites aren't run by me, and their files don't match the official releases; `arke-explorer.com` and `github.com/arke-file-explorer` [serve malware](https://github.com/Koimsurai/Arke/issues/1034). Every release lists SHA-256 checksums to check against, and Arke never asks for administrator rights when it first starts.
 
 <table align="center">
@@ -117,21 +117,18 @@
 | کپی کردن ۲۰٬۰۱۱ فایل (۱۵۴ مگابایت) به پوشه‌ای دیگر | 22.2 s | فایل اکسپلورر: 208.1 s |
 | یک پوشه شامل ۲۰٬۰۱۱ فایل را به سطل بازیافت بفرستید. | 0.2 s | فایل اکسپلورر: 22.0 s |
 | حذف دائمی پوشه‌ای شامل ۲۰٬۰۱۱ فایل (Shift+Delete) | 9.1 s | فایل اکسپلورر: 35.3 s |
-| Move 20,000 files into another folder on the same drive | 33.6 s | فایل اکسپلورر: 82.1 s |
-| Extract 10,019 files from a ZIP | 7.7 s | فایل اکسپلورر: 120.2 s |
-| Copy 2,050 small files to a network share‡ | 21.8 s | فایل اکسپلورر: 85.5 s |
-| Copy a 1 GB text log to a network share‡ | 15.8 s | فایل اکسپلورر: 46.0 s |
-| Find one file anywhere on C:\* | 3.4 s | فایل اکسپلورر: no result after 90 s |
-| Open a folder with 1,000,000 files† | 2.5 s, 319 MB | File Pilot 0.8.5: 3.1 s, 667 MB · فایل اکسپلورر: 5.7 s |
-| Index a ReFS drive (1.3 million items) from scratch | 10.2 s | Everything 1.4.1: 118 s |
+| ۲۰٬۰۰۰ فایل را به پوشه‌ای دیگر در همان درایو منتقل کنید | 33.6 s | فایل اکسپلورر: 82.1 s |
+| استخراج ۱۰٬۰۱۹ فایل از یک فایل ZIP | 7.7 s | فایل اکسپلورر: 120.2 s |
+| کپی کردن ۲۰۵۰ فایل کوچک به یک فضای اشتراکی در شبکه‡ | 21.8 s | فایل اکسپلورر: 85.5 s |
+| یک فایل لاگ متنی ۱ گیگابایتی را به یک فضای اشتراکی در شبکه کپی کنید‡ | 15.8 s | فایل اکسپلورر: 46.0 s |
+| پیدا کردن یک فایل در هر کجای C:\* | 3.4 s | فایل اکسپلورر: بدون نتیجه پس از 90 s |
+| باز کردن پوشه‌ای حاوی ۱,۰۰۰,۰۰۰ فایل† | 2.5 s, 319 MB | فایل پایلوت 0.8.5: ۳.۱ ثانیه، ۶۶۷ مگابایت · فایل اکسپلورر: 5.7 s |
+| نمایه‌سازی یک درایو ReFS (شامل ۱.۳ میلیون آیتم) از ابتدا | 10.2 s | همه چیز 1.4.1: 118 s |
 
-All on one PC with company-managed antivirus, which slows every program down. With Microsoft Defender
-alone the gaps are smaller: [numbers from another PC](docs/benchmarks.md#with-microsoft-defender-alone).<br>
-\* Outside the folders Windows Search indexes; inside them, File Explorer is much faster.<br>
-† Arke's window took 2 to 4 s to appear at each start while the antivirus checked it. From the
-window appearing to the full list: Arke 0.3 s, File Pilot 2.7 s, File Explorer 5.3 s.<br>
-‡ A Windows share on a laptop over Wi-Fi (about 20 MB/s). Arke copies several files at once and asks
-for SMB compression, which helps text most; already compressed files gain less.<br>
+همه روی یک کامپیوتر، همراه با آنتی‌ویروسی که توسط شرکت مدیریت می‌شود و سرعت اجرای تمام برنامه‌ها را کاهش می‌دهد. اما با استفاده از مایکروسافت دیفندر به‌تنهایی، شکاف‌های امنیتی کمتر خواهند بود.: [اعداد از یک رایانه دیگر](docs/benchmarks.md#with-microsoft-defender-alone).<br>
+\* در خارج از پوشه‌هایی که توسط جستجوی ویندوز نمایه‌سازی می‌شوند، فایل اکسپلورر بسیار سریع‌تر عمل می‌کند.<br>
+† هنگام هر بار اجرا، ۲ تا ۴ ثانیه طول می‌کشید تا پنجره‌ی آرک ظاهر شود، چرا که آنتی‌ویروس آن را بررسی می‌کرد. مدت‌زمانِ سپری‌شده از لحظه‌ی ظاهر شدن پنجره تا نمایش فهرست کامل عبارت بود از: ۰.۳ ثانیه برای آرک، ۲.۷ ثانیه برای File Pilot و ۵.۳ ثانیه برای File Explorer.<br>
+‡ اشتراک‌گذاری ویندوز روی لپ‌تاپ از طریق وای‌فای (حدود ۲۰ مگابایت بر ثانیه). آرک چندین فایل را به‌طور همزمان کپی می‌کند و فشرده‌سازی SMB را درخواست می‌کند که بیشتر به متن کمک می‌کند؛ فایل‌های فشرده‌شده قبلی حجم کمتری دارند.<br>
 [How this was measured](docs/benchmarks.md)
 
 ## Install
@@ -149,38 +146,35 @@ scoop bucket add arke https://github.com/Koimsurai/scoop-bucket
 scoop install arke/arke
 ```
 
-Arke checks GitHub for a new version about once an hour and installs only files signed with its own
-key. The exes aren't code-signed for Windows, so SmartScreen may ask for confirmation the first time
+آرک تقریباً هر ساعت یک بار گیت‌هاب را برای نسخه جدید بررسی می‌کند و فقط فایل‌هایی را که با کلید خودش امضا شده‌اند نصب می‌کند. فایل‌های اجرایی برای ویندوز با کد امضا نشده‌اند، بنابراین ممکن است اسمارت‌اسکرین بار اول درخواست تأیید کند
 ([step by step](https://arke.page/docs)).
 
 ### پیش‌نمایش لینوکس
 
-Arke runs on Linux too, as a preview that comes with the release candidates for now: X11 and Wayland,
-x86_64 and ARM64. This installs it in your home folder, without root:
+آرک روی لینوکس هم اجرا می‌شود، به عنوان پیش‌نمایشی که فعلاً با گزینه‌های انتشار ارائه می‌شود: X11 و Wayland،
+x86_64 و ARM64. این دستور آن را در پوشه خانه شما، بدون نیاز به روت، نصب می‌کند:
 
 ```bash
 curl -fsSL https://github.com/Koimsurai/Arke/releases/latest/download/install.sh | sh
 ```
 
-[Packages, distributions and what works so far](https://github.com/Koimsurai/Arke/issues/65)
+[بسته‌ها، توزیع‌ها و آنچه تاکنون کارآمد بوده است](https://github.com/Koimsurai/Arke/issues/65)
 
-## FAQ
+## پرسش‌های متداول
 
 <details>
-<summary><b>Does AGPL affect me if I just use it, at home or at work?</b></summary>
+<summary><b>اگر صرفاً از آن استفاده کنم — چه در خانه و چه در محل کار — آیا AGPL شامل حال من می‌شود؟</b></summary>
 
-No. The license only adds obligations when you distribute a modified Arke (or offer it over a
-network); using it, including inside a company, carries none.
+خیر. این مجوز تنها زمانی تعهداتی ایجاد می‌کند که شما نسخه‌ای تغییریافته از آرک را توزیع کنید (یا آن را از طریق شبکه ارائه دهید)؛ استفاده از آن — از جمله در داخل یک شرکت — هیچ‌گونه تعهدی به همراه ندارد.
 
 </details>
 
 <details>
-<summary><b>What does it change on my system, and how do I remove it?</b></summary>
+<summary><b>این کار چه تغییری در سیستم من ایجاد می‌کند و چگونه می‌توانم آن را حذف کنم؟?</b></summary>
 
-Nothing unless you ask. The installer, the optional search service and the optional "Open folders in
-Arke" setting write to the registry, and each is undone when you remove it or turn it off.
-[What Arke changes on your system](docs/system-changes.md) lists every key and file. Settings › About
-and updates › **Remove Arke from this PC** removes it all.
+هیچ‌چیز، مگر اینکه خودتان بخواهید. برنامه نصب، سرویس جستجوی اختیاری و تنظیمِ اختیاریِ «باز کردن پوشه‌ها در Arke» در رجیستری تغییراتی ایجاد می‌کنند؛ با حذف یا غیرفعال کردن هر یک از آن‌ها، تغییرات مربوط به آن نیز لغو می‌شود.
+[تغییراتی که آرک در سیستم شما ایجاد می‌کند](docs/system-changes.md) تمام کلیدها و فایل‌ها را فهرست می‌کند. تنظیمات › درباره
+و به‌روزرسانی‌ها › گزینه **حذف آرک از این رایانه**، همه آن‌ها را پاک می‌کند.
 
 </details>
 
