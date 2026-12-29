@@ -258,14 +258,14 @@ cargo nextest run --workspace  # tests
 از ویرایشگر Zed. نحو جستجو به این صورت است [همه چیز](https://www.voidtools.com/), این ظاهر تا حد زیادی مدیون ... است. [فایل‌ها](https://files.community/) اپلیکیشن، و نوار کناریِ زبانه‌ها، اشاره‌ای به مرورگر Arc است.
 به لطفِ [LINUX DO](https://linux.do) جامعه.
 
-آرک انتخاب اپلیکیشن بود [Windows Weekly 1013](https://twit.tv/shows/windows-weekly/episodes/1013) و تحت پوشش قرار گرفته است [Thurrott](https://www.thurrott.com/windows/windows-11/344630/tip-get-this-free-rust-based-file-explorer-replacement),
-[Neowin](https://www.neowin.net/news/all-new-windows-11-file-explorer-shows-insane-speed-feats-vs-official-microsoft-app/),
+آرک انتخاب اپلیکیشن بود [ویندوز ویکلی ۱۰۱۳](https://twit.tv/shows/windows-weekly/episodes/1013) و تحت پوشش قرار گرفته است [Thurrott](https://www.thurrott.com/windows/windows-11/344630/tip-get-this-free-rust-based-file-explorer-replacement),
+[نیووین](https://www.neowin.net/news/all-new-windows-11-file-explorer-shows-insane-speed-feats-vs-official-microsoft-app/),
 [Wccftech](https://wccftech.com/this-free-rust-based-windows-11-file-explorer-alternative-sends-20000-files-to-the-recycle-bin-in-just-0-2-seconds-over-200x-faster-than-microsofts-own/),
 [Mado no Mori](https://forest.watch.impress.co.jp/docs/review/2163895.html) (ژاپنی),
-[WinFuture](https://winfuture.de/news,163197.html) (آلمانی),
+[وین فیوچر](https://winfuture.de/news,163197.html) (آلمانی),
 [IT-Connect](https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/) (فرانسوی) و
-[Ruan Yifeng's tech weekly #420](https://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html) (چینی).
-It is listed in [awesome-rust](https://github.com/rust-unofficial/awesome-rust),
+[هفته‌نامه فناوری روان ییفنگ #420](https://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html) (چینی).
+در فهرست شده است [awesome-rust](https://github.com/rust-unofficial/awesome-rust),
 [awesome-gpui](https://github.com/zed-industries/awesome-gpui) و روی
 [AlternativeTo](https://alternativeto.net/software/arke/about/).
 
