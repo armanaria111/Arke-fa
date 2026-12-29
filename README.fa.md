@@ -49,50 +49,45 @@
   <tr>
     <td align="center" width="25%"><h3>22 s</h3>کپی کردن ۲۰،۰۰۰ فایل کوچک<br><sub>فایل اکسپلورر: ۳.۵ دقیقه</sub></td>
     <td align="center" width="25%"><h3>0.2 s</h3>یک پوشه شامل ۲۰٬۰۰۰ فایل به سطل بازیافت<br><sub>فایل اکسپلورر: 22 s</sub></td>
-    <td align="center" width="25%"><h3>3 s</h3>to find a file anywhere on C:<br><sub>فایل اکسپلورر: nothing after 90 s</sub></td>
-    <td align="center" width="25%"><h3>0</h3>telemetry, accounts<br>or ads<br><sub>free and open source</sub></td>
+    <td align="center" width="25%"><h3>3 s</h3>برای پیدا کردن یک فایل در هر کجای C:<br><sub>فایل اکسپلورر: nothing after 90 s</sub></td>
+    <td align="center" width="25%"><h3>0</h3>telemetry, حساب‌ها<br>یا تبلیغات<br><sub>آزاد و متن‌باز</sub></td>
   </tr>
 </table>
 
-## Why Arke
+## چرا آرک
 
-- **It stays responsive.** Listing, sorting, thumbnails, search and file operations all run off the UI
-  thread. An offline network share or a folder with 100,000 files doesn't stop you from scrolling,
-  typing or switching tabs.
-- **It's quick with files too.** Copies run several files at once, and a whole folder goes to the
-  Recycle Bin in one step, however many files it holds.
-- **It finds anything, instantly.** Arke keeps a file name index of your local drives, current the
-  moment you open it.
-- **It's built for many folders at once.** Tabs in a vertical sidebar, workspaces one click apart, and
-  two folders side by side.
-- **It's safe with your system.** Nothing in Windows changes unless you ask for it ([what can change,
-  and how it is undone](docs/system-changes.md)). Shell extensions from other programs run in a
-  separate process, so a buggy one can't take Arke down.
+- **پاسخگو باقی می‌ماند.** فهرست کردن، مرتب‌سازی، ریزعکس‌ها، جستجو و عملیات فایل، همگی از طریق رابط کاربری اجرا می‌شوند. اشتراک‌گذاری آفلاین در شبکه یا پوشه‌ای با ۱۰۰۰۰۰ فایل، مانع از پیمایش، تایپ یا تغییر تب‌ها نمی‌شود.
+- **با فایل‌ها هم سریع عمل می‌کند.** کپی ها چندین فایل را همزمان اجرا می کنند و یک پوشه کامل به آن می رود 
+سطل بازیافت در یک مرحله، هر تعداد فایلی که در آن نگهداری می شود.
+- **هر چیزی را فوراً پیدا می‌کند.** آرک فهرستی از نام فایل‌های موجود در درایوهای محلی شما تهیه می‌کند که در لحظه‌ی باز کردن برنامه، کاملاً به‌روز است.
+- **این برای تعداد زیادی پوشه به‌طور هم‌زمان ساخته شده است.** زبانه در نوار کناری عمودی، فضاهای کاری با فاصلهٔ یک کلیک، و
+دو پوشه در کنار یکدیگر.
+- **با سیستم شما مشکلی ندارد.** هیچ چیز در ویندوز تغییر نمی‌کند مگر اینکه شما درخواست کنید ([چه چیزی می‌تواند تغییر کند، و چگونه می‌توان آن را لغو کرد])](docs/system-changes.md)). افزونه‌های شل مربوط به سایر برنامه‌ها در یک پردازش جداگانه اجرا می‌شوند؛ بنابراین، اگر یکی از آن‌ها دچار اشکال باشد، نمی‌تواند باعث از کار افتادن آرک شود.
 
-If Arke is useful to you, a ⭐ on GitHub helps other people find it.
+اگر آرک برایتان مفید است، ثبت یک ⭐ در گیت‌هاب به دیگران کمک می‌کند تا آن را پیدا کنند.
 
-## Features
+## ویژگی‌ها
 
 <table>
   <tr>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/layout-editor-dark.webp"><img src=".github/assets/layout-editor.webp" alt="Dragging the Delete button from the toolbar into the layout editor's bin"></picture><br><b>Layout editor</b><br>Drag the toolbar's buttons and the sidebar's sections right on the window, and hide what you don't use.</td>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/photos-dark.webp"><img src=".github/assets/photos.webp" alt="Scrolling through the Photos view, the months and years beside it"></picture><br><b>Photos view</b><br>Pictures at their own shapes, none cropped, with the months and years beside them.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/layout-editor-dark.webp"><img src=".github/assets/layout-editor.webp" alt="Dragging the Delete button from the toolbar into the layout editor's bin"></picture><br><b>ویرایشگر چیدمان</b><br>دکمه‌های نوار ابزار و بخش‌های نوار کناری را درون پنجره جابه‌جا کنید و مواردی را که استفاده نمی‌کنید، پنهان نمایید.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/photos-dark.webp"><img src=".github/assets/photos.webp" alt="Scrolling through the Photos view, the months and years beside it"></picture><br><b>نمای عکس‌ها</b><br>تصاویر با شکل‌های خاص خودشان، بدون هیچ‌گونه برش، همراه با ماه‌ها و سال‌ها در کنارشان.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/split-view-dark.webp"><img src=".github/assets/split-view.webp" alt="Two folders side by side, details on the left and icons on the right"></picture><br><b>Split view</b><br>Two folders side by side, browsed in sync or compared. With the tabs on top, each side has its own.</td>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/quick-look-dark.webp"><img src=".github/assets/quick-look.webp" alt="Quick Look showing a Markdown file"></picture><br><b>Quick Look</b><br>Space previews images, camera raw files, PDF, Office, Markdown, code, archives, videos and audio.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/split-view-dark.webp"><img src=".github/assets/split-view.webp" alt="Two folders side by side, details on the left and icons on the right"></picture><br><b>نمای تقسیم‌شده</b><br>دو پوشه در کنار یکدیگر که می‌توان آن‌ها را به‌صورت همگام مرور یا با هم مقایسه کرد. در بخش بالایی، هر طرف زبانه‌های مختص به خود را دارد.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/quick-look-dark.webp"><img src=".github/assets/quick-look.webp" alt="Quick Look showing a Markdown file"></picture><br><b>نگاهی اجمالی</b><br>Space previews images, camera raw files, PDF, Office, Markdown, code, archives, videos and audio.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/tags-dark.webp"><img src=".github/assets/tags.webp" alt="Pointing at a tag, and the files that have it stand out"></picture><br><b>Tags</b><br>Any number on a file or folder, by dragging or from the menu. Point at a tag to see what has it, or search for it.</td>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/search-dark.webp"><img src=".github/assets/search.webp" alt="Results from the whole computer while typing a name"></picture><br><b>Search</b><br>As you type, in a folder or the whole computer, with filters for type, size and date, and inside files (<a href="docs/search.md">search syntax</a>).</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/tags-dark.webp"><img src=".github/assets/tags.webp" alt="Pointing at a tag, and the files that have it stand out"></picture><br><b>برچسب‌ها</b><br>هر شماره‌ای روی یک فایل یا پوشه، با کشیدن یا از منو. روی یک برچسب اشاره کنید تا ببینید چه چیزی آن را دارد، یا آن را جستجو کنید.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/search-dark.webp"><img src=".github/assets/search.webp" alt="Results from the whole computer while typing a name"></picture><br><b>جستجو</b><br>As you type, in a folder or the whole computer, with filters for type, size and date, and inside files (<a href="docs/search.md">search syntax</a>).</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/shelf-dark.webp"><img src=".github/assets/shelf.webp" alt="Copying two files from the Shelf into the open folder"></picture><br><b>Shelf</b><br>Collect files from different folders, then drop them all where they belong.</td>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/workspaces-dark.webp"><img src=".github/assets/workspaces.webp" alt="Switching between workspaces at the bottom of the sidebar"></picture><br><b>Workspaces</b><br>A set of tabs kept as one icon. Click to switch to another set.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/shelf-dark.webp"><img src=".github/assets/shelf.webp" alt="Copying two files from the Shelf into the open folder"></picture><br><b>قفسه</b><br>فایل‌ها را از پوشه‌های مختلف جمع‌آوری کنید، سپس همه‌ی آن‌ها را در جای مناسب خود قرار دهید.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/workspaces-dark.webp"><img src=".github/assets/workspaces.webp" alt="Switching between workspaces at the bottom of the sidebar"></picture><br><b>فضاهای کاری</b><br>مجموعه‌ای از زبانه‌ها که به صورت یک آیکون نمایش داده می‌شوند. برای جابه‌جایی به مجموعه‌ای دیگر، روی آن کلیک کنید.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/context-menu-dark.webp"><img src=".github/assets/context-menu.webp" alt="Arke's context menu"></picture><br><b>A fast context menu</b><br>In your order, with your own programs and scripts in it. The full Windows menu is one click away.</td>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/themes-dark.webp"><img src=".github/assets/themes.webp" alt="Theme and accent color settings, light and dark"></picture><br><b>Your colors</b><br>Light, dark, dark gray and black themes, accent colors, and a background tint or image.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/context-menu-dark.webp"><img src=".github/assets/context-menu.webp" alt="Arke's context menu"></picture><br><b>یک منوی زمینه‌ای سریع</b><br>در محیط سفارش‌سازی‌شده‌ی شما، که شامل برنامه‌ها و اسکریپت‌های اختصاصی‌تان است؛ دسترسی به منوی کامل ویندوز تنها با یک کلیک امکان‌پذیر است..</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/themes-dark.webp"><img src=".github/assets/themes.webp" alt="Theme and accent color settings, light and dark"></picture><br><b>رنگ‌های شما</b><br>تم‌های روشن، تیره، خاکستری تیره و سیاه، رنگ‌های تأکیدی، و ته‌رنگ یا تصویر پس‌زمینه.</td>
   </tr>
 </table>
 
@@ -109,7 +104,7 @@ If Arke is useful to you, a ⭐ on GitHub helps other people find it.
 
 [All features](docs/features.md) · [Questions and known limitations](docs/faq.md) · [All documentation](docs/README.md) · [Changelog](CHANGELOG.md)
 
-## Performance
+## عملکرد
 
 <p align="center"><img src=".github/assets/responsive.gif" alt="Arke on a folder of 100,000 files: scrolling, reversing the sort and opening search while it lists them, then reporting an offline server while browsing goes on (real time)"></p>
 
