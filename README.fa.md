@@ -135,8 +135,8 @@
 هر دو فایل دانلودی، آرک یکسانی هستند و از ویژگی‌ها و به‌روزرسانی‌های مشابهی برخوردارند:
 
 - **نصب‌کننده**: آرک را به منوی شروع و بخش تنظیمات › برنامه‌ها اضافه می‌کند؛ این کار برای حساب کاربری شما بدون نیاز به تأیید مدیر، و یا برای تمامی کاربران قابل انجام است.
-- **قابل حمل**: a single exe that runs from any folder. Settings › About and updates › **حذف آرک
-  from this PC** removes it.
+- **قابل حمل**: یک فایل اجرایی (exe) واحد که از هر پوشه‌ای قابل اجراست. تنظیمات › درباره و به‌روزرسانی‌ها › **حذف آرک
+  از این رایانه** آن را حذف می‌کند.
 
 با [Scoop](https://scoop.sh), که سپس آن را به‌روز نگه می‌دارد:
 
@@ -190,37 +190,37 @@ Koimsurai/Arke` تأیید می‌کند که یک فایل اجرایی (exe) �
 <details>
 <summary><b>آیا نسخه لینوکس یا مک‌او‌اس وجود خواهد داشت؟</b></summary>
 
-لینوکس وارد شده است [پیش‌نمایش](#linux-preview). پشتیبانی از macOS در آینده می‌آید: دور نخست بررسی‌ها نشان می‌دهد که آرک می‌تواند روی این سیستم‌عامل اجرا شود، اما هنوز تاریخی برای آن تعیین نشده است. ([where it stands](https://github.com/Koimsurai/Arke/discussions/1314)).
+لینوکس وارد شده است [پیش‌نمایش](#linux-preview). پشتیبانی از مک‌اواس در آینده می‌آید: دور نخست بررسی‌ها نشان می‌دهد که آرک می‌تواند روی این سیستم‌عامل اجرا شود، اما هنوز تاریخی برای آن تعیین نشده است. ([در وضعیتی که قرار دارد](https://github.com/Koimsurai/Arke/discussions/1314)).
 
 </details>
 
 ## کارهایی که آرک انجام نخواهد داد
 
-این موارد اغلب پیش می‌آیند و حل‌وفصل می‌شوند.; [the reasons and what to use instead](docs/what-arke-wont-do.md).
+این موارد اغلب پیش می‌آیند و حل‌وفصل می‌شوند.; [دلایل و جایگزین‌های پیشنهادی](docs/what-arke-wont-do.md).
 
-- **افزونه‌هایی که درون آرک اجرا می‌شوند.** Other programs work with it through the
-  [integration API](docs/integration.md).
+- **افزونه‌هایی که درون آرک اجرا می‌شوند.** برنامه‌های دیگر از طریق آن کار می‌کنند
+  [یکپارچه‌سازی API](docs/integration.md).
 - **به‌طور پیش‌فرض، کد را در برنامه‌های دیگر قرار دهید.** Replacing their Open and Save dialogs would need it;
   [where that stands](https://github.com/Koimsurai/Arke/discussions/1288).
-- **به‌صورت جداگانه با دسترسی مدیر اجرا کنید.** Only the operation that needs it asks.
+- **به‌صورت جداگانه با دسترسی مدیر اجرا کنید.** تنها عملیاتی که به آن نیاز دارد، درخواست می‌کند.
 - **پشتیبانی ویژه برای یک برنامه واحد.**
 - **منوی زمینه‌ای خودِ ویندوز** in place of Arke's. Other programs' items are in Arke's menu too, all in
   the first level if you like.
 - **دسترسی به شبکه‌ای که درخواست نکرده‌اید**, or telemetry.
 - **یک مرورگر وب** inside Arke.
-- **محیطی متناسب با هر سلیقه**, or **anything that makes Arke slower**.
-- **درخواست‌های ادغام**, until around 1.0.
+- **محیطی متناسب با هر سلیقه**, or **هر چیزی که باعث شود آرک کندتر شود**.
+- **درخواست‌های ادغام**, تا حدودِ 1.0.
 
 ## بازخورد
 
-**تنظیمات › درباره و به‌روزرسانی‌ها › گزارش مشکل** fills in an issue with your versions, the main
+**تنظیمات › درباره و به‌روزرسانی‌ها › گزارش مشکل** مشکلی را با نسخه‌های شما پر می‌کند، اصلی
 تنظیمات و آخرین سطرهای ثبت‌وقایع، البته با حذف نام‌های مربوط به حساب کاربری، رایانه، سرور و فایل‌ها. در سیستم‌عامل ویندوز، اطلاعاتی شامل نحوه نصب آرک (با پنهان کردن نام پوشه‌ها) و میزان مصرف حافظه آن، فهرست محصولات آنتی‌ویروسِ شناسایی‌شده توسط امنیت ویندوز و وضعیت فعال یا غیرفعال بودن آن‌ها، فیلترهای سیستم فایلِ مرتبط با آنتی‌ویروس، و همچنین نوع هر درایو، سیستم فایل، وضعیت Dev Drive، وضعیت قفل BitLocker و فضای خالی آن (با پنهان کردن برچسب‌ها) نیز ارائه می‌شود. پیش از ارسال هرگونه داده، می‌توانید متن دقیق آن را مشاهده کنید. اگر برنامه آرک اجرا نمی‌شود، فایل ثبت‌وقایع... `%LOCALAPPDATA%\Arke\arke.log` (on
 لینوکس, `~/.local/state/arke/arke.log`). ایده‌ها و اصلاحات جمله‌بندی مورد استقبال قرار می‌گیرند.
 [مسائل](https://github.com/Koimsurai/Arke/issues) هم.
 
 ## حمایت از آرک
 
-آرک رایگان و متن‌باز است، نسخه پولی ندارد و همه ویژگی‌ها برای همه در دسترس است. اگر مایل به تشکر هستید، می‌توانید ... [Ko-fi](https://ko-fi.com/koimsurai) or, with WeChat Pay or Alipay, on
+آرک رایگان و متن‌باز است، نسخه پولی ندارد و همه ویژگی‌ها برای همه در دسترس است. اگر مایل به تشکر هستید، می‌توانید ... [Ko-fi](https://ko-fi.com/koimsurai) یا، با WeChat Pay یا Alipay، در
 [爱发电 (Afdian)](https://afdian.com/a/koimsurai).
 این پول فقط به ابزارهای هوش مصنوعی که آرک با آنها ساخته شده و به ماشین‌هایی که آن را روی آنها آزمایش می‌کنند، تعلق می‌گیرد. این [سیستم] هیچ چیزی را قفل‌گشایی نمی‌کند، و عدم پشتیبانی کاملاً اشکالی ندارد.
 
@@ -240,7 +240,7 @@ cargo nextest run --workspace  # tests
 
 آرک برای دریافت قابلیت امضای کد، به بنیاد «ساین‌پث» (SignPath Foundation) درخواست داده است. نسخه‌های منتشرشده هنوز امضا نشده‌اند.
 
-پس از تأیید: امضای کد رایگان ارائه شده توسط [SignPath.io](https://about.signpath.io/), certificate by
+پس از تأیید: امضای کد رایگان ارائه شده توسط [SignPath.io](https://about.signpath.io/), گواهی‌نامه صادره توسط
 [SignPath Foundation](https://signpath.org/).
 
 - ثبت‌کنندگان و بازبینان: [Koimsurai](https://github.com/Koimsurai)
@@ -254,13 +254,12 @@ cargo nextest run --workspace  # tests
 
 ## سپاس‌گزاری‌ها
 
-Arke is built on [GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui), the UI framework
-of the Zed editor. The search syntax follows [Everything](https://www.voidtools.com/), the look owes a
-lot to the [Files](https://files.community/) app, and the tab sidebar is a nod to the Arc browser.
-Thanks to the [LINUX DO](https://linux.do) community.
+آرک بر پایهٔ ... بنا شده است [GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui), the UI framework
+از ویرایشگر Zed. نحو جستجو به این صورت است [Everything](https://www.voidtools.com/), the look owes a
+lot to the [Files](https://files.community/) اپلیکیشن، و نوار کناریِ زبانه‌ها، اشاره‌ای به مرورگر Arc است.
+به لطفِ [LINUX DO](https://linux.do) جامعه.
 
-Arke was the app pick of [Windows Weekly 1013](https://twit.tv/shows/windows-weekly/episodes/1013) and has
-been covered by [Thurrott](https://www.thurrott.com/windows/windows-11/344630/tip-get-this-free-rust-based-file-explorer-replacement),
+آرک انتخاب اپلیکیشن بود [Windows Weekly 1013](https://twit.tv/shows/windows-weekly/episodes/1013) و تحت پوشش قرار گرفته است [Thurrott](https://www.thurrott.com/windows/windows-11/344630/tip-get-this-free-rust-based-file-explorer-replacement),
 [Neowin](https://www.neowin.net/news/all-new-windows-11-file-explorer-shows-insane-speed-feats-vs-official-microsoft-app/),
 [Wccftech](https://wccftech.com/this-free-rust-based-windows-11-file-explorer-alternative-sends-20000-files-to-the-recycle-bin-in-just-0-2-seconds-over-200x-faster-than-microsofts-own/),
 [Mado no Mori](https://forest.watch.impress.co.jp/docs/review/2163895.html) (Japanese),
@@ -268,7 +267,7 @@ been covered by [Thurrott](https://www.thurrott.com/windows/windows-11/344630/ti
 [IT-Connect](https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/) (French) and
 [Ruan Yifeng's tech weekly #420](https://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html) (Chinese).
 It is listed in [awesome-rust](https://github.com/rust-unofficial/awesome-rust),
-[awesome-gpui](https://github.com/zed-industries/awesome-gpui) and on
+[awesome-gpui](https://github.com/zed-industries/awesome-gpui) و روی
 [AlternativeTo](https://alternativeto.net/software/arke/about/).
 
 ## نام
@@ -284,17 +283,15 @@ It is listed in [awesome-rust](https://github.com/rust-unofficial/awesome-rust),
 <a href="https://www.star-history.com/#Koimsurai/Arke&Date">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Koimsurai/Arke&type=Date&theme=dark">
-    <img src="https://api.star-history.com/svg?repos=Koimsurai/Arke&type=Date" alt="Arke's GitHub stars over time">
+    <img src="https://api.star-history.com/svg?repos=Koimsurai/Arke&type=Date" alt="تعداد ستاره‌های آرک در گیت‌هاب در گذر زمان">
   </picture>
 </a>
 
 ## مجوز
 
-[AGPL-3.0](LICENSE). Third-party notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), the
-dependencies' license texts in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+[AGPL-3.0](LICENSE). اطلاعیه‌های شخص ثالث موجود است [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), متون مجوز وابستگی‌ها در [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 
-You can fork and change Arke. If you publish a modified version, keep the copyright notice, say that
-it is modified, and give it its own name and logo: see [NOTICE](NOTICE) and
+شما می‌توانید آرک را منشعب کرده و تغییر دهید. اگر نسخه اصلاح‌شده‌ای را منتشر می‌کنید، اطلاعیه حق چاپ را نگه دارید، بگویید که اصلاح‌شده است و نام و لوگوی مخصوص به خود را به آن بدهید: ببینید [NOTICE](NOTICE) و
 [TRADEMARK.md](TRADEMARK.md).
 
-Copyright © 2026 Koimsurai ([NOTICE](NOTICE))
+کپی رایت © 2026 Koimsurai ([NOTICE](NOTICE))
