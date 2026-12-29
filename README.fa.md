@@ -43,7 +43,7 @@
 </div>
 
 > [!Important]
-> آرک فقط در اینجا منتشر می‌شود [انتشارهای گیت‌هاب](https://github.com/Koimsurai/Arke/releases) و از طریقِ [Scoop bucket](https://github.com/Koimsurai/scoop-bucket), با میرور که روی آن نصب شده [سورس‌فورج](https://sourceforge.net/projects/arke/). [arke.page](https://arke.page) این وب‌سایت رسمی است و دکمه‌های دانلود آن به همان نسخه‌های منتشرشده در گیت‌هاب منتهی می‌شوند. سایر سایت‌ها توسط من اداره نمی‌شوند و فایل‌های موجود در آن‌ها با نسخه‌های رسمی مطابقت ندارند؛ `arke-explorer.com` و `github.com/arke-file-explorer` [ارائه بدافزار](https://github.com/Koimsurai/Arke/issues/1034). برای هر نسخه، مجموع‌های کنترلی (checksums) از نوع SHA-256 جهت بررسی و تطبیق ارائه شده است و آرک نیز هنگام اولین اجرا، هرگز درخواست دسترسی‌های مدیریتی نمی‌کند.
+> آرک فقط در اینجا منتشر می‌شود [انتشارهای گیت‌هاب](https://github.com/Koimsurai/Arke/releases) و از طریقِ [سطل اسکوپ](https://github.com/Koimsurai/scoop-bucket), با میرور که روی آن نصب شده [سورس‌فورج](https://sourceforge.net/projects/arke/). [arke.page](https://arke.page) این وب‌سایت رسمی است و دکمه‌های دانلود آن به همان نسخه‌های منتشرشده در گیت‌هاب منتهی می‌شوند. سایر سایت‌ها توسط من اداره نمی‌شوند و فایل‌های موجود در آن‌ها با نسخه‌های رسمی مطابقت ندارند؛ `arke-explorer.com` و `github.com/arke-file-explorer` [ارائه بدافزار](https://github.com/Koimsurai/Arke/issues/1034). برای هر نسخه، مجموع‌های کنترلی (checksums) از نوع SHA-256 جهت بررسی و تطبیق ارائه شده است و آرک نیز هنگام اولین اجرا، هرگز درخواست دسترسی‌های مدیریتی نمی‌کند.
 <table align="center">
   <tr>
     <td align="center" width="25%"><h3>22 s</h3>کپی کردن ۲۰،۰۰۰ فایل کوچک<br><sub>فایل اکسپلورر: ۳.۵ دقیقه</sub></td>
