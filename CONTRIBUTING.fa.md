@@ -1,14 +1,14 @@
 # مشارکت
 
-<p align="center"><b>فارسی</b> · <a href="CONTRIBUTING.zh-CN.md">简体中文</a> · <a href="CONTRIBUTING.zh-TW.md">繁體中文</a> · <a href="CONTRIBUTING.ja.md">日本語</a> · <a href="CONTRIBUTING.de.md">Deutsch</a> · <a href="CONTRIBUTING.es.md">Español</a> · <a href="CONTRIBUTING.pt-BR.md">Português (Brasil)</a> · <a href="CONTRIBUTING.ru.md">Русский</a> · <a href="CONTRIBUTING.fr.md">Français</a> · <a href="CONTRIBUTING.ko.md">한국어</a></p>
+<p align="center"><b>انگلیسی</b> · <a href="CONTRIBUTING.zh-CN.md">چینی ساده‌شده</a> · <a href="CONTRIBUTING.fa.md">فارسی</a> · <a href="CONTRIBUTING.zh-TW.md">چینی سنتی</a> · <a href="CONTRIBUTING.ja.md">ژاپنی</a> · <a href="CONTRIBUTING.de.md">آلمانی</a> · <a href="CONTRIBUTING.es.md">اسپانیایی</a> · <a href="CONTRIBUTING.pt-BR.md">پرتغالی (برزیل)</a> · <a href="CONTRIBUTING.ru.md">روسی</a> · <a href="CONTRIBUTING.fr.md">فرانسوی</a> · <a href="CONTRIBUTING.ko.md">کره‌ای</a></p>
 
 ترجمه‌ها این صفحه را تا بخش ترجمه‌ها پوشش می‌دهند؛ توسعه و انتشارها تنها به زبان انگلیسی هستند.
 
 گزارش اشکالات، ایده‌ها و بازخوردها بسیار مورد استقبال قرار می‌گیرند، زیرا
 [مسائل](https://github.com/Koimsurai/Arke/issues), و پرسش‌هایی در
 [بحث‌ها](https://github.com/Koimsurai/Arke/discussions). اگر کسی همان چیز را درخواست می‌کرد
-در آن مورد (issue) — که در بالا سنجاق شده است — به‌جای ایجاد یک مورد جدید، یک 👍 اضافه کنید.
-[پردرخواست‌ترین قابلیت‌ها](https://github.com/Koimsurai/Arke/issues/1716) are counted from those.
+در آن مورد مسئله — که در بالا سنجاق شده است — به‌جای ایجاد یک مورد جدید، یک 👍 اضافه کنید.
+[پردرخواست‌ترین قابلیت‌ها](https://github.com/Koimsurai/Arke/issues/1716) از میان آن‌ها شمرده می‌شوند.
 یادداشت‌های زیر برای ساختن آرک توسط خودتان یا کار روی fork در نظر گرفته شده‌اند.
 
 ## درخواست‌های ادغام
@@ -28,7 +28,7 @@
 
 زبان‌های آرک با هوش مصنوعی ترجمه و با دست بررسی می‌شوند، بنابراین اصلاحات از سوی افرادی که صحبت می‌کنند
 آنها مفیدترین کمکی هستند که وجود دارد. از
-[فرم ترجمه](https://github.com/Koimsurai/Arke/issues/new?template=translation.yml): which
+[فرم ترجمه](https://github.com/Koimsurai/Arke/issues/new?template=translation.yml): که
 زبان، کجای آرک، الان چی میگه و چی باید بگه. چندین اصلاح کوچک در یک اصلاحیه
 زبان می‌تواند در یک موضوع خاص مطرح شود.
 
@@ -63,26 +63,25 @@ Commit messages follow [Conventional Commits](https://www.conventionalcommits.or
 72 characters; use the body, if needed, for why. To check them locally, run
 `git config core.hooksPath .githooks` once.
 
-Ground rules for the code:
+اصول کلی برای کد:
 
-- Nothing slow on the UI thread: file system, shell and network calls run on background
-  threads and report back.
-- The registry is only written by the opt-in "Open folders in Arke" setting, only under
-  `HKEY_CURRENT_USER\Software\Classes`, through `arke_core::folder_handler` (previous values
-  backed up and restored exactly when the setting is turned off). The one exception is Arke's
-  COM class for programs running as administrator, under `HKEY_LOCAL_MACHINE\Software\Classes`
-  (`arke_core::folder_handler::machine`), written and removed only by a short elevated run of the
-  exe the user approved (`--register-elevated`, `--unregister-elevated`). Tests use the in-memory
-  registry, never the real one. The optional index service is installed only when the user asks,
-  with administrator approval (the Service Control Manager then records it under
+- هیچ عملیات کندی در ترد رابط کاربری (UI thread) انجام نمی‌شود: فراخوانی‌های مربوط به سیستم فایل، شل (shell) و شبکه در ترد‌های پس‌زمینه اجرا شده و نتایج را بازمی‌گردانند.
+- رجیستری فقط با تنظیمات انتخابی «باز کردن پوشه‌ها در آرک» و فقط در زیر آن نوشته می‌شود
+  `HKEY_CURRENT_USER\Software\Classes`, از میان `arke_core::folder_handler` (مقادیر قبلی
+  دقیقاً زمانی که تنظیمات خاموش می‌شود، پشتیبان‌گیری و بازیابی می‌شوند). تنها استثنا، شرکت آرک است.
+  کلاس COM برای برنامه‌هایی که به عنوان مدیر اجرا می‌شوند، تحت `HKEY_LOCAL_MACHINE\Software\Classes`
+  (`arke_core::folder_handler::machine`), نوشته شده و تنها با یک اجرای کوتاه و بلند از
+  exe کاربر تأیید کرد (`--register-elevated`, `--unregister-elevated`). آزمون‌ها از حافظه اصلی (in-memory) استفاده می‌کنند
+  رجیستری، هرگز رجیستری واقعی نیست. سرویس ایندکس اختیاری فقط زمانی نصب می‌شود که کاربر درخواست کند،
+  با تأیید مدیر (مدیر کنترل خدمات سپس آن را در زیر ثبت می‌کند)
   `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services`).
-- Third-party shell extensions are never loaded into the Arke process; the Windows context
-  menu is read in a separate `--shell-host` process.
-- UI text lives in `crates/app/locales/*.yml` (split by topic: settings, menus, operations,
-  browse, workspace, first_run, network), `crates/core/locales/core.yml` and
+- افزونه‌های پوسته شخص ثالث هرگز در فرآیند آرک بارگذاری نمی‌شوند؛ زمینه ویندوز
+  منو به صورت جداگانه خوانده می‌شود `--shell-host` process.
+- متن رابط کاربری در ... قرار دارد `crates/app/locales/*.yml` (تقسیم بر اساس موضوع: تنظیمات، منوها، عملیات،
+  مرور، فضای کاری، اجرای اولیه، شبکه), `crates/core/locales/core.yml` و
   `crates/remote/locales/remote.yml`, every key in every language Arke ships.
-- Anything Arke leaves on the system outside its own folders (a shortcut, a Credential Manager
-  entry, the jump list, the search service) must also be undone by "Remove Arke from this PC"
+- هر چیزی که آرک خارج از پوشه‌های خودش روی سیستم باقی می‌گذارد (یک میانبر، یک مدیر اعتبارنامه)
+  ورودی، فهرست پرش ، سرویس جستجو) نیز باید با گزینه «حذف آرک از این رایانه لغو یا پاک‌سازی شوند.
   (`crates/app/src/uninstall.rs`). Try `arke --uninstall` only on a copy of the exe with
   `APPDATA` and `LOCALAPPDATA` pointing into `%TEMP%` and `ARKE_UNINSTALL_SANDBOX=1`, which leaves
   out the service, saved passwords and the jump list; `--dry-run` only lists the steps.
