@@ -1,3 +1,4 @@
+<div dir="rtl" align="right">
 <p align="center"><img src="crates/app/assets/brand/arke.svg" width="96" alt="لوگوی آرک"></p>
 
 <h1 align="center">آرک</h1>
@@ -294,3 +295,4 @@ cargo nextest run --workspace  # tests
 [TRADEMARK.md](TRADEMARK.md).
 
 کپی رایت © 2026 Koimsurai ([NOTICE](NOTICE))
+
