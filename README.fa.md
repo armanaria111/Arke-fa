@@ -29,7 +29,7 @@ GPU-rendered, written in Rust, one small exe.</p>
 
 <div align="center">
 
-### Download
+### دانلود
 
 | | x64 | ARM64 |
 | --- | --- | --- |
