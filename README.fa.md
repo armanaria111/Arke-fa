@@ -49,7 +49,7 @@
   <tr>
     <td align="center" width="25%"><h3>22 s</h3>کپی کردن ۲۰،۰۰۰ فایل کوچک<br><sub>فایل اکسپلورر: ۳.۵ دقیقه</sub></td>
     <td align="center" width="25%"><h3>0.2 s</h3>یک پوشه شامل ۲۰٬۰۰۰ فایل به سطل بازیافت<br><sub>فایل اکسپلورر: 22 s</sub></td>
-    <td align="center" width="25%"><h3>3 s</h3>برای پیدا کردن یک فایل در هر کجای C:<br><sub>فایل اکسپلورر: nothing after 90 s</sub></td>
+    <td align="center" width="25%"><h3>3 s</h3>برای پیدا کردن یک فایل در هر کجای C:<br><sub>فایل اکسپلورر: هیچ‌چیز بعد از آن 90 s</sub></td>
     <td align="center" width="25%"><h3>0</h3>telemetry, حساب‌ها<br>یا تبلیغات<br><sub>آزاد و متن‌باز</sub></td>
   </tr>
 </table>
@@ -79,7 +79,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/tags-dark.webp"><img src=".github/assets/tags.webp" alt="Pointing at a tag, and the files that have it stand out"></picture><br><b>برچسب‌ها</b><br>هر شماره‌ای روی یک فایل یا پوشه، با کشیدن یا از منو. روی یک برچسب اشاره کنید تا ببینید چه چیزی آن را دارد، یا آن را جستجو کنید.</td>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/search-dark.webp"><img src=".github/assets/search.webp" alt="Results from the whole computer while typing a name"></picture><br><b>جستجو</b><br>As you type, in a folder or the whole computer, with filters for type, size and date, and inside files (<a href="docs/search.md">search syntax</a>).</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/search-dark.webp"><img src=".github/assets/search.webp" alt="Results from the whole computer while typing a name"></picture><br><b>جستجو</b><br>هم‌زمان با تایپ شما، در یک پوشه یا کل رایانه، با امکان اعمال فیلتر بر اساس نوع، اندازه و تاریخ، و همچنین جستجو در محتوای فایل‌ها (<a href="docs/search.md">نحو جستجو</a>).</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/shelf-dark.webp"><img src=".github/assets/shelf.webp" alt="Copying two files from the Shelf into the open folder"></picture><br><b>قفسه</b><br>فایل‌ها را از پوشه‌های مختلف جمع‌آوری کنید، سپس همه‌ی آن‌ها را در جای مناسب خود قرار دهید.</td>
@@ -91,25 +91,20 @@
   </tr>
 </table>
 
-- **Sidebar**: favorites in groups, and your tabs, there or along the top.
-- **Views**: Details, List, icons, columns and Photos. Each folder remembers its view, sorting, grouping
-  and columns.
-- **Files**: jobs you can pause one by one, undo and redo, and batch rename.
-- **Places**: network shares that fail fast when offline and take many small files at once, OneDrive
-  status, phones, SFTP, WebDAV and FTP (experimental), and zip, 7z, tar and RAR archives.
-- **Windows**: optionally opens folders instead of File Explorer, and scripts and launchers can talk to
-  it ([integration](docs/integration.md)).
-- **Keyboard and screen readers**: everything can be reached from the keyboard, every shortcut can be
-  changed ([keyboard guide](docs/keyboard.md)), and it works with screen readers (checked with NVDA).
+- **نوار کناری**: موارد دلخواه در گروه‌ها، و زبانه‌های شما؛ آنجا یا در امتدادِ بالای صفحه قرار دارند.
+- **بازدیدها**: جزئیات، فهرست، آیکون‌ها، ستون‌ها و تصاویر. هر پوشه، نحوه نمایش، مرتب‌سازی، گروه‌بندی و ستون‌های خود را به خاطر می‌سپارد.
+- **فایل‌ها**: می‌توانید کارها را یکی‌یکی متوقف کنید، عملیات را لغو یا دوباره اجرا نمایید و آن‌ها را به‌صورت گروهی تغییر نام دهید.
+- **مکان‌ها**: اشتراک‌گذاری‌های شبکه که در حالت آفلاین به سرعت از کار می‌افتند و فایل‌های کوچک زیادی را به طور همزمان دریافت می‌کنند، وضعیت وان‌درایو، تلفن‌ها، SFTP، WebDAV و FTP (آزمایشی)، و آرشیوهای zip، 7z، tar و RAR.
+- **ویندوز**: به صورت اختیاری به جای فایل اکسپلورر، پوشه‌ها را باز می‌کند و اسکریپت‌ها و لانچرها می‌توانند با آن ارتباط برقرار کنند ([یکپارچه‌سازی](docs/integration.md)).
+- **صفحه‌کلید و صفحه‌خوان‌ها**: همه چیز از طریق صفحه‌کلید قابل دسترسی است و هر میانبری را می‌توان تغییر داد. ([راهنمای صفحه‌کلید](docs/keyboard.md)), و با صفحه‌خوان‌ها کار می‌کند (با NVDA بررسی شده است).
 
-[All features](docs/features.md) · [Questions and known limitations](docs/faq.md) · [All documentation](docs/README.md) · [Changelog](CHANGELOG.md)
+[تمام ویژگی‌ها](docs/features.md) · [پرسش‌ها و محدودیت‌های شناخته‌شده](docs/faq.md) · [تمام مستندات](docs/README.md) · [فهرست تغییرات](CHANGELOG.md)
 
 ## عملکرد
 
 <p align="center"><img src=".github/assets/responsive.gif" alt="Arke on a folder of 100,000 files: scrolling, reversing the sort and opening search while it lists them, then reporting an offline server while browsing goes on (real time)"></p>
 
-Side by side on the same PC and the same files, each timed from the key press (the timers show real
-seconds):
+در کنار هم، روی یک رایانه و با استفاده از فایل‌های یکسان؛ زمان‌گیری برای هر مورد از لحظه فشردن کلید آغاز شده است (زمان‌سنج‌ها ثانیه‌های واقعی را نشان می‌دهند):
 
 <p align="center"><img src=".github/assets/copy-compare.gif" alt="Copying a folder of 20,011 files (154 MB) into another folder: Arke in 22.2 s, File Explorer in 208.1 s (8× speed; the timers show real seconds)"><br><sub>Copying 20,011 files (154 MB) into another folder · 8× speed</sub></p>
 
@@ -141,11 +136,10 @@ for SMB compression, which helps text most; already compressed files gain less.<
 
 ## Install
 
-Both downloads are the same Arke, with the same features and updates:
+هر دو فایل دانلودی، آرک یکسانی هستند و از ویژگی‌ها و به‌روزرسانی‌های مشابهی برخوردارند:
 
-- **Installer**: adds Arke to the Start menu and to Settings › Apps, for your account without
-  administrator approval, or for all users.
-- **Portable**: a single exe that runs from any folder. Settings › About and updates › **Remove Arke
+- **نصب‌کننده**: آرک را به منوی Start و بخش Settings › Apps اضافه می‌کند؛ این کار برای حساب کاربری شما بدون نیاز به تأیید مدیر، و یا برای تمامی کاربران قابل انجام است.
+- **قابل حمل**: a single exe that runs from any folder. Settings › About and updates › **Remove Arke
   from this PC** removes it.
 
 With [Scoop](https://scoop.sh), which then keeps it up to date:
