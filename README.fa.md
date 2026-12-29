@@ -295,4 +295,4 @@ cargo nextest run --workspace  # tests
 [TRADEMARK.md](TRADEMARK.md).
 
 کپی رایت © 2026 Koimsurai ([NOTICE](NOTICE))
-
+</div>
