@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/Koimsurai/Arke/releases"><img src="https://img.shields.io/github/v/release/Koimsurai/Arke?label=version&color=c2410c" alt="Latest release"></a>
   <a href="https://github.com/Koimsurai/Arke/stargazers"><img src="https://img.shields.io/github/stars/Koimsurai/Arke?style=flat&label=stars&color=c2410c" alt="GitHub stars"></a>
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-c2410c" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-c2410c" alt="ویندوز ۱۰ و ۱۱">
   <a href="#linux-preview"><img src="https://img.shields.io/badge/Linux-beta-c2410c" alt="Linux beta"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-c2410c" alt="AGPL-3.0"></a>
 </p>
@@ -49,7 +49,7 @@
     <td align="center" width="25%"><h3>22 s</h3>کپی کردن ۲۰،۰۰۰ فایل کوچک<br><sub>فایل اکسپلورر: ۳.۵ دقیقه</sub></td>
     <td align="center" width="25%"><h3>0.2 s</h3>یک پوشه شامل ۲۰٬۰۰۰ فایل به سطل بازیافت<br><sub>فایل اکسپلورر: 22 s</sub></td>
     <td align="center" width="25%"><h3>3 s</h3>برای پیدا کردن یک فایل در هر کجای C:<br><sub>فایل اکسپلورر: هیچ‌چیز بعد از آن 90 s</sub></td>
-    <td align="center" width="25%"><h3>0</h3>telemetry, حساب‌ها<br>یا تبلیغات<br><sub>آزاد و متن‌باز</sub></td>
+    <td align="center" width="25%"><h3>0</h3>تله‌متری, حساب‌ها<br>یا تبلیغات<br><sub>آزاد و متن‌باز</sub></td>
   </tr>
 </table>
 
@@ -77,7 +77,7 @@
     <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/quick-look-dark.webp"><img src=".github/assets/quick-look.webp" alt="نمایش یک فایل مارک‌داون در نگاهی اجمالی"></picture><br><b>نگاهی اجمالی</b><br>فضای پیش‌نمایشی از تصاویر، فایل‌های خام دوربین، PDF، اسناد آفیس، فایل‌های Markdown، کدها، فایل‌های آرشیو، ویدیوها و فایل‌های صوتی ارائه می‌دهد.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/tags-dark.webp"><img src=".github/assets/tags.webp" alt="Pointing at a tag, and the files that have it stand out"></picture><br><b>برچسب‌ها</b><br>هر شماره‌ای روی یک فایل یا پوشه، با کشیدن یا از منو. روی یک برچسب اشاره کنید تا ببینید چه چیزی آن را دارد، یا آن را جستجو کنید.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/tags-dark.webp"><img src=".github/assets/tags.webp" alt="با اشاره به یک برچسب، فایل‌های دارای آن برچسب برجسته می‌شوند."></picture><br><b>برچسب‌ها</b><br>هر شماره‌ای روی یک فایل یا پوشه، با کشیدن یا از منو. روی یک برچسب اشاره کنید تا ببینید چه چیزی آن را دارد، یا آن را جستجو کنید.</td>
     <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/search-dark.webp"><img src=".github/assets/search.webp" alt="Results from the whole computer while typing a name"></picture><br><b>جستجو</b><br>هم‌زمان با تایپ شما، در یک پوشه یا کل رایانه، با امکان اعمال فیلتر بر اساس نوع، اندازه و تاریخ، و همچنین جستجو در محتوای فایل‌ها (<a href="docs/search.md">نحو جستجو</a>).</td>
   </tr>
   <tr>
@@ -86,7 +86,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/context-menu-dark.webp"><img src=".github/assets/context-menu.webp" alt="Arke's context menu"></picture><br><b>یک منوی زمینه‌ای سریع</b><br>در محیط سفارش‌سازی‌شده‌ی شما، که شامل برنامه‌ها و اسکریپت‌های اختصاصی‌تان است؛ دسترسی به منوی کامل ویندوز تنها با یک کلیک امکان‌پذیر است..</td>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/themes-dark.webp"><img src=".github/assets/themes.webp" alt="Theme and accent color settings, light and dark"></picture><br><b>رنگ‌های شما</b><br>تم‌های روشن، تیره، خاکستری تیره و سیاه، رنگ‌های تأکیدی، و ته‌رنگ یا تصویر پس‌زمینه.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/themes-dark.webp"><img src=".github/assets/themes.webp" alt="تنظیمات رنگ‌بندی و رنگ تأکیدی، روشن و تیره"></picture><br><b>رنگ‌های شما</b><br>تم‌های روشن، تیره، خاکستری تیره و سیاه، رنگ‌های تأکیدی، و ته‌رنگ یا تصویر پس‌زمینه.</td>
   </tr>
 </table>
 
@@ -126,7 +126,7 @@
 
 همه روی یک کامپیوتر، همراه با آنتی‌ویروسی که توسط شرکت مدیریت می‌شود و سرعت اجرای تمام برنامه‌ها را کاهش می‌دهد. اما با استفاده از مایکروسافت دیفندر به‌تنهایی، شکاف‌های امنیتی کمتر خواهند بود.: [اعداد از یک رایانه دیگر](docs/benchmarks.md#with-microsoft-defender-alone).<br>
 \* در خارج از پوشه‌هایی که توسط جستجوی ویندوز نمایه‌سازی می‌شوند، فایل اکسپلورر بسیار سریع‌تر عمل می‌کند.<br>
-† هنگام هر بار اجرا، ۲ تا ۴ ثانیه طول می‌کشید تا پنجره‌ی آرک ظاهر شود، چرا که آنتی‌ویروس آن را بررسی می‌کرد. مدت‌زمانِ سپری‌شده از لحظه‌ی ظاهر شدن پنجره تا نمایش فهرست کامل عبارت بود از: ۰.۳ ثانیه برای آرک، ۲.۷ ثانیه برای File Pilot و ۵.۳ ثانیه برای فایل اکسپلورر.<br>
+† هنگام هر بار اجرا، ۲ تا ۴ ثانیه طول می‌کشید تا پنجره‌ی آرک ظاهر شود، چرا که آنتی‌ویروس آن را بررسی می‌کرد. مدت‌زمانِ سپری‌شده از لحظه‌ی ظاهر شدن پنجره تا نمایش فهرست کامل عبارت بود از: ۰.۳ ثانیه برای آرک، ۲.۷ ثانیه برای فایل پایلوت و ۵.۳ ثانیه برای فایل اکسپلورر.<br>
 ‡ اشتراک‌گذاری ویندوز روی لپ‌تاپ از طریق وای‌فای (حدود ۲۰ مگابایت بر ثانیه). آرک چندین فایل را به‌طور همزمان کپی می‌کند و فشرده‌سازی SMB را درخواست می‌کند که بیشتر به متن کمک می‌کند؛ فایل‌های فشرده‌شده قبلی حجم کمتری دارند.<br>
 [نحوه اندازه‌گیری این مورد](docs/benchmarks.md)
 
@@ -200,15 +200,15 @@ Koimsurai/Arke` تأیید می‌کند که یک فایل اجرایی (exe) �
 
 - **افزونه‌هایی که درون آرک اجرا می‌شوند.** برنامه‌های دیگر از طریق آن کار می‌کنند
   [یکپارچه‌سازی API](docs/integration.md).
-- **به‌طور پیش‌فرض، کد را در برنامه‌های دیگر قرار دهید.** Replacing their Open and Save dialogs would need it;
-  [where that stands](https://github.com/Koimsurai/Arke/discussions/1288).
+- **به‌طور پیش‌فرض، کد را در برنامه‌های دیگر قرار دهید.** جایگزینی کادرهای گفتگوی باز کردن و ذخیره آنها به آن نیاز دارد;
+  [وضعیت آن در چه مرحله‌ای است](https://github.com/Koimsurai/Arke/discussions/1288).
 - **به‌صورت جداگانه با دسترسی مدیر اجرا کنید.** تنها عملیاتی که به آن نیاز دارد، درخواست می‌کند.
 - **پشتیبانی ویژه برای یک برنامه واحد.**
-- **منوی زمینه‌ای خودِ ویندوز** in place of Arke's. Other programs' items are in Arke's menu too, all in
-  the first level if you like.
-- **دسترسی به شبکه‌ای که درخواست نکرده‌اید**, or telemetry.
-- **یک مرورگر وب** inside Arke.
-- **محیطی متناسب با هر سلیقه**, or **هر چیزی که باعث شود آرک کندتر شود**.
+- **منوی زمینه‌ای خودِ ویندوز** به جای منوی آرک. موارد برنامه‌های دیگر هم در منوی آرک هستند، همه در
+  سطح اول، اگر مایلید.
+- **دسترسی به شبکه‌ای که درخواست نکرده‌اید**, یا تله‌متری.
+- **یک مرورگر وب** درونِ آرک.
+- **محیطی متناسب با هر سلیقه**, یا **هر چیزی که باعث شود آرک کندتر شود**.
 - **درخواست‌های ادغام**, تا حدودِ 1.0.
 
 ## بازخورد
@@ -246,26 +246,25 @@ cargo nextest run --workspace  # tests
 - ثبت‌کنندگان و بازبینان: [Koimsurai](https://github.com/Koimsurai)
 - تأییدکنندگان: [Koimsurai](https://github.com/Koimsurai)
 
-فقط فایل‌های اجرایی ساخته شده توسط گردش کار انتشار این مخزن در GitHub Actions از یک commit برچسب‌گذاری شده امضا خواهند شد و من هر نسخه را قبل از امضا، دستی تأیید می‌کنم.
+فقط فایل‌های اجرایی ساخته شده توسط گردش کار انتشار این مخزن در گیت‌هاب اکشنز از یک commit برچسب‌گذاری شده امضا خواهند شد و من هر نسخه را قبل از امضا، دستی تأیید می‌کنم.
 
 ## حریم خصوصی
 
-آرک هیچ‌گونه داده‌ای درباره شما یا فایل‌هایتان جمع‌آوری یا ارسال نمی‌کند. این برنامه تنها در موارد زیر به اینترنت متصل می‌شود: بررسی گیت‌هاب برای یافتن نسخه جدید (که قابل غیرفعال‌سازی است)، دانلود نسخه جدید، و دسترسی به مکان‌های شبکه‌ای که خودتان آن‌ها را باز می‌کنید. ([details](docs/system-changes.md#network-access)).
+آرک هیچ‌گونه داده‌ای درباره شما یا فایل‌هایتان جمع‌آوری یا ارسال نمی‌کند. این برنامه تنها در موارد زیر به اینترنت متصل می‌شود: بررسی گیت‌هاب برای یافتن نسخه جدید (که قابل غیرفعال‌سازی است)، دانلود نسخه جدید، و دسترسی به مکان‌های شبکه‌ای که خودتان آن‌ها را باز می‌کنید. ([جزئیات](docs/system-changes.md#network-access)).
 
 ## سپاس‌گزاری‌ها
 
-آرک بر پایهٔ ... بنا شده است [GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui), the UI framework
-از ویرایشگر Zed. نحو جستجو به این صورت است [Everything](https://www.voidtools.com/), the look owes a
-lot to the [Files](https://files.community/) اپلیکیشن، و نوار کناریِ زبانه‌ها، اشاره‌ای به مرورگر Arc است.
+آرک بر پایهٔ ... بنا شده است [GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui), چارچوب رابط کاربری
+از ویرایشگر Zed. نحو جستجو به این صورت است [همه چیز](https://www.voidtools.com/), این ظاهر تا حد زیادی مدیون ... است. [فایل‌ها](https://files.community/) اپلیکیشن، و نوار کناریِ زبانه‌ها، اشاره‌ای به مرورگر Arc است.
 به لطفِ [LINUX DO](https://linux.do) جامعه.
 
 آرک انتخاب اپلیکیشن بود [Windows Weekly 1013](https://twit.tv/shows/windows-weekly/episodes/1013) و تحت پوشش قرار گرفته است [Thurrott](https://www.thurrott.com/windows/windows-11/344630/tip-get-this-free-rust-based-file-explorer-replacement),
 [Neowin](https://www.neowin.net/news/all-new-windows-11-file-explorer-shows-insane-speed-feats-vs-official-microsoft-app/),
 [Wccftech](https://wccftech.com/this-free-rust-based-windows-11-file-explorer-alternative-sends-20000-files-to-the-recycle-bin-in-just-0-2-seconds-over-200x-faster-than-microsofts-own/),
-[Mado no Mori](https://forest.watch.impress.co.jp/docs/review/2163895.html) (Japanese),
-[WinFuture](https://winfuture.de/news,163197.html) (German),
-[IT-Connect](https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/) (French) and
-[Ruan Yifeng's tech weekly #420](https://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html) (Chinese).
+[Mado no Mori](https://forest.watch.impress.co.jp/docs/review/2163895.html) (ژاپنی),
+[WinFuture](https://winfuture.de/news,163197.html) (آلمانی),
+[IT-Connect](https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/) (فرانسوی) و
+[Ruan Yifeng's tech weekly #420](https://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html) (چینی).
 It is listed in [awesome-rust](https://github.com/rust-unofficial/awesome-rust),
 [awesome-gpui](https://github.com/zed-industries/awesome-gpui) و روی
 [AlternativeTo](https://alternativeto.net/software/arke/about/).
