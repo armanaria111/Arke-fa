@@ -8,6 +8,7 @@ _version: 2
 # ─── Known folders and drives (win::load_places)
 place.profile:
   en: "User folder"
+  fa: "پوشه کاربر"
   zh-TW: "使用者資料夾"
   zh-CN: "用户文件夹"
   de: Benutzerordner
@@ -26,6 +27,7 @@ place.profile:
   cs: Uživatelská složka
 place.desktop:
   en: Desktop
+  fa: دسکتاپ
   zh-TW: 桌面
   zh-CN: 桌面
   de: Desktop
@@ -44,6 +46,7 @@ place.desktop:
   cs: Plocha
 place.downloads:
   en: Downloads
+  fa: دانلودها
   zh-TW: 下載
   zh-CN: 下载
   de: Downloads
@@ -62,6 +65,7 @@ place.downloads:
   cs: Stažené soubory
 place.documents:
   en: Documents
+  fa: اسنادها
   zh-TW: 文件
   zh-CN: 文档
   de: Dokumente
@@ -80,6 +84,7 @@ place.documents:
   cs: Dokumenty
 place.pictures:
   en: Pictures
+  fa: تصاویر
   zh-TW: 圖片
   zh-CN: 图片
   de: Bilder
@@ -98,6 +103,7 @@ place.pictures:
   cs: Obrázky
 place.music:
   en: Music
+  fa: موزیک
   zh-TW: 音樂
   zh-CN: 音乐
   de: Musik
@@ -116,6 +122,7 @@ place.music:
   cs: Hudba
 place.videos:
   en: Videos
+  fa: ویدئوها
   zh-TW: 影片
   zh-CN: 视频
   de: Videos
@@ -135,6 +142,7 @@ place.videos:
 # ─── Top bar
 nav.back:
   en: Back
+  fa: برگشت
   zh-TW: 返回
   zh-CN: 后退
   de: Zurück
@@ -153,6 +161,7 @@ nav.back:
   cs: Zpět
 nav.forward:
   en: Forward
+  fa: Forward
   zh-TW: 前進
   zh-CN: 前进
   de: Vorwärts
